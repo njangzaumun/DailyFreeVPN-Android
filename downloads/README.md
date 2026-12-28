@@ -1,8 +1,14 @@
 # DailyFreeVPN · Downloads
 
-## Android 8.0+ · v2.9.4
+## Android 8.0+ · v2.9.5
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+**v2.9.5** · ပင်မစာမျက်နှာတွင် ကြော်ငြာမရှိပါ။ အခမဲ့ Key ရယူရန်ကို ဖွင့်မှသာ စပွန်ဆာကြော်ငြာ ပေါ်နိုင်ပြီး × ကိုနှိပ်၍ ပိတ်နိုင်ပါသည်။ ဝယ်ယူမှုချိတ်ထားသော အကောင့်နှင့် မျှဝေ Plan အဖွဲ့ဝင်များကို မပြပါ။
+
+The home screen keeps its navigation visible. The Free Key dialog can show an optional sponsor message for eligible signed-in free users while disconnected. Linked purchases and shared plans are excluded. No advertising SDK or automatic video playback.
+
+主页顶部导航保持可见。仅符合条件的免费用户在 VPN 未连接时可在免费密钥窗口看到可关闭的赞助信息。已关联购买记录的账号及共享套餐成员不显示广告。
 
 Google ဖြင့် ဝင်လျှင် မူလ Gmail လိပ်စာကို ရွေးပါ။ v2.9.2 မှစပြီး App ထဲတွင် အပ်ဒိတ်လုပ်နိုင်ပါသည်။ ဗားရှင်းအဟောင်းများတွင် မူလ App ကို မဖြုတ်ဘဲ APK အသစ်ကို ထပ်တင်ပါ။ နောက်ဗားရှင်းထွက်ရင် App ဖွင့်ချိန်မှာ အသိပေးပါမယ်။ **အပ်ဒိတ်လုပ်ရန်** ကို နှိပ်ပြီး Android မှာ **Update** ကို အတည်ပြုပါ။ **နောက်မှ** ကို ရွေးပြီး ဆက်သုံးနိုင်ပါတယ်။
 
@@ -66,7 +72,7 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.4 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.5 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
