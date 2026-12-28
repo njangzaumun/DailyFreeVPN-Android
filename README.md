@@ -1,14 +1,14 @@
 # DailyFreeVPN
 
-## Android 8.0+ · v2.9.2
+## Android 8.0+ · v2.9.3
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
 
-လက်ရှိ App ကို မဖြုတ်ဘဲ v2.9.2 ကို တစ်ကြိမ် ထပ်တင်ပါ။ နောက်ဗားရှင်းထွက်ရင် App ဖွင့်ချိန်မှာ အသိပေးပါမယ်။ **အပ်ဒိတ်လုပ်ရန်** ကို နှိပ်ပြီး Android မှာ **Update** ကို အတည်ပြုပါ။ **နောက်မှ** ကို ရွေးပြီး ဆက်သုံးနိုင်ပါတယ်။
+Google ဖြင့် ဝင်လျှင် မူလ Gmail လိပ်စာကို ရွေးပါ။ v2.9.2 မှစပြီး App ထဲတွင် အပ်ဒိတ်လုပ်နိုင်ပါသည်။ ဗားရှင်းအဟောင်းများတွင် မူလ App ကို မဖြုတ်ဘဲ APK အသစ်ကို ထပ်တင်ပါ။ နောက်ဗားရှင်းထွက်ရင် App ဖွင့်ချိန်မှာ အသိပေးပါမယ်။ **အပ်ဒိတ်လုပ်ရန်** ကို နှိပ်ပြီး Android မှာ **Update** ကို အတည်ပြုပါ။ **နောက်မှ** ကို ရွေးပြီး ဆက်သုံးနိုင်ပါတယ်။
 
-Install v2.9.2 over your current app once. For future releases, tap **Update** in DailyFreeVPN to download the right APK for your device. If Android prompts you, allow installs from DailyFreeVPN and confirm **Update**. Choose **Later** to keep using the current version.
+For Google sign-in, select your original Gmail address. If you run a version older than 2.9.2, install the latest APK over it once. From v2.9.2 onward, tap **Update** in DailyFreeVPN to download the right APK for your device. If Android prompts you, allow installs from DailyFreeVPN and confirm **Update**. Choose **Later** to keep using the current version.
 
-请直接安装 v2.9.2，无需卸载旧版。以后打开应用时如有新版本，点按**立即更新**即可下载。请按 Android 提示允许 DailyFreeVPN 安装应用并确认更新，也可以选择**稍后**。
+使用 Google 登录时，请选择原来的 Gmail 地址。低于 v2.9.2 的版本请直接安装新版 APK，无需卸载旧版。以后打开应用时如有新版本，点按**立即更新**即可下载。请按 Android 提示允许 DailyFreeVPN 安装应用并确认更新，也可以选择**稍后**。
 
 **စက်အမျိုးအစား မသိရင် အပေါ်က Universal တစ်ဖိုင်ပဲ ဒေါင်းပါ။** ဖုန်းနဲ့ Tablet အတွက် CPU အမျိုးအစားကို ကိုယ်တိုင်ရွေးဖို့ မလိုပါဘူး။ GitHub မှာ ဒေါင်းမရရင် [Website ကနေ ဒီဖိုင်ကိုပဲ ဒေါင်းနိုင်ပါတယ်](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk)။
 
@@ -72,7 +72,7 @@ These screens use synthetic accounts in an isolated Android test build.
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.2 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.3 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
@@ -88,7 +88,7 @@ Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is
 
 <img src="Tablet.png" width="640" alt="Android Tablet စမ်းသပ်ချိတ်ဆက်ပုံ">
 
-## Android 2.9.2 · အသုံးပြုစည်းကမ်းများ
+## Android 2.9.3 · အသုံးပြုစည်းကမ်းများ
 
 **အကူအညီ → အသုံးပြုစည်းကမ်းများ** မှာ အခမဲ့နဲ့ အစမ်းသုံးခွင့်၊ Plan နဲ့ စက်ကန့်သတ်ချက်၊ ငွေပေးချေမှု၊ Plan ပြန်ယူနည်း၊ ငွေပြန်အမ်းမှု၊ အကောင့်လုံခြုံရေးနဲ့ အသုံးပြုရာမှာ လိုက်နာရမယ့်အချက်တွေကို အင်တာနက်မလိုဘဲ ဖတ်နိုင်ပါတယ်။ အခမဲ့ Key ယူတဲ့အခါ၊ Plan ဝယ်တဲ့အခါနဲ့ ပြေစာတင်တဲ့အခါမှာလည်း သက်ဆိုင်ရာ စည်းကမ်းတွေကို တိုက်ရိုက်ဖတ်နိုင်ပါတယ်။
 
@@ -215,9 +215,9 @@ Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 ## Verify the download
 
 - Android package `com.dailyfreevpn.shop` (version code 16)
-- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `4053ebd32908e84d445c3836613d42a729457b795fb70b257187d9dc2499566d`
-- ARM APK SHA-256 `f205fe887124f4c161e3def7e4de440eb20321fff6a3b811359e888528eab6ee`
-- Intel APK SHA-256 `98a19dec7a663810f6e75f23eea913ee6855a7adf9312494b153b15ec270196e`
+- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `9b84c9c4f80dc5f40dd2d167fb6d95640f5bd12c3c51a8bcb665e67052b8c025`
+- ARM APK SHA-256 `aa5b85354784bfaeeb487ecdcc61739d36f635e352e07c71fb27571a1b2f0888`
+- Intel APK SHA-256 `6ee9879832518147bc72cc7862f2bf7e6bfb0374746946ee35c158688e7d81bf`
 - Signing certificate SHA-256 `759c7053d25bde438107f65bbe934666991df5ee033e02a69900f7f40a75842c`
 
 ## Third-party software
