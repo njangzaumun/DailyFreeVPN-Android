@@ -8,7 +8,7 @@ Google ဖြင့် ဝင်လျှင် မူလ Gmail လိပ်စ�
 
 For Google sign-in, select your original Gmail address. If you run a version older than 2.9.2, install the latest APK over it once. From v2.9.2 onward, tap **Update** in DailyFreeVPN to download the right APK for your device. If Android prompts you, allow installs from DailyFreeVPN and confirm **Update**. Choose **Later** to keep using the current version.
 
-使用 Google 登录时，请选择原来的 Gmail 地址。低于 v2.9.2 的版本请直接安装新版 APK，无需卸载旧版。以后打开应用时如有新版本，点按**立即更新**即可下载。请按 Android 提示允许 DailyFreeVPN 安装应用并确认更新，也可以选择**稍后**。
+使用 Google 登录时，请确认页面显示 DailyFreeVPN 和 DF 标志，再选择原来的 Gmail 地址。低于 v2.9.2 的版本请直接安装新版 APK，无需卸载旧版。以后打开应用时如有新版本，点按**立即更新**即可下载。请按 Android 提示允许 DailyFreeVPN 安装应用并确认更新，也可以选择**稍后**。
 
 **စက်အမျိုးအစား မသိရင် အပေါ်က Universal တစ်ဖိုင်ပဲ ဒေါင်းပါ။** ဖုန်းနဲ့ Tablet အတွက် CPU အမျိုးအစားကို ကိုယ်တိုင်ရွေးဖို့ မလိုပါဘူး။ GitHub မှာ ဒေါင်းမရရင် [Website ကနေ ဒီဖိုင်ကိုပဲ ဒေါင်းနိုင်ပါတယ်](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk)။
 
@@ -108,20 +108,20 @@ Tap the globe at the top of the home screen and select **မြန်မာ**, *
 
 ပင်မစာမျက်နှာ ညာဘက်အပေါ်က လူပုံကို နှိပ်ပါ။ **Create account** နဲ့ ပထမဆုံး အကောင့်ဖွင့်ပါ။ ရှိပြီးသားဆိုရင် **Sign in** ကို ရွေးပြီး မူလ Email နဲ့ OTP အတည်ပြုပါ။ စကားဝှက် မလိုပါ။ အကောင့်မေ့ရင် **Sign in → အကောင့်မေ့နေပါသလား** ကို နှိပ်ပါ။ မူလ Email ကို လက်ခံနိုင်ဖို့ လိုပါတယ်။
 
-**Sign in with Google** ကို ရွေးရင် Browser မှာ Gmail ကို ရွေးပါ။ Google ခွင့်ပြုချက်မှာ SHINGRA လို့ ပေါ်နိုင်ပါတယ်။ DailyFreeVPN နဲ့ SHINGRA အကောင့်တွေ သီးခြားဖြစ်ပါတယ်။ Browser ကနေ App ပြန်ဖွင့်ပါ။ အလိုအလျောက် မပွင့်ရင် ပြထားတဲ့ ကုဒ် ၈ လုံးကို ၂ မိနစ်အတွင်း App ထဲမှာ ထည့်ပါ။ ကိုယ့် Gmail ဟုတ်မဟုတ် စစ်ပြီး အတည်ပြုပါ။ မအောင်မြင်ရင် မူလ Email OTP နဲ့ ဝင်နိုင်ပါတယ်။
+**Sign in with Google** ကို နှိပ်ပါ။ Google စာမျက်နှာမှာ **DailyFreeVPN** နာမည်နဲ့ DF လိုဂိုကို စစ်ပြီး မူလ Gmail ကို ရွေးပါ။ App အလိုအလျောက် ပြန်မပွင့်ရင် Browser မှာ ပြထားတဲ့ ကုဒ် ၈ လုံးကို ၂ မိနစ်အတွင်း App ထဲမှာ ထည့်ပါ။ အီးမေးလ်လိပ်စာ မှန်ကြောင်း စစ်ပြီး အတည်ပြုပါ။ Email OTP နဲ့လည်း ဝင်နိုင်ပါတယ်။
 
 - **Profile** မှာ အမည်ပြင်၊ Account ID ကူးနိုင်ပါတယ်။ မူလစက်မှာ တခြား Email နဲ့ Free Key ပြောင်းယူလို့မရပါ။
 - VPN စတင်ရန် **ချိတ်ဆက်ရန် (Connect)** ကို နှိပ်ပါ။ ရပ်တန့်ရန် **ဖြုတ်ရန် (Disconnect)** ကို နှိပ်ပါ။ သိမ်းဆည်းထားသော Key ကို သက်တမ်းအတွင်း ပြန်လည်အသုံးပြုနိုင်သည်။
 - **My Plans** မှာ အကောင့်ဝင်ပြီး သုံးနေရာလုံးက ဝယ်ယူထားတဲ့ Order တွေ ပြန်တွေ့နိုင်ပါတယ်။ အရင် Order တွေကို မူလဖုန်းရဲ့ **ဒီ Order ကို ချိတ်ရန်** ကနေ တစ်ခုချင်း ချိတ်နိုင်ပါတယ်။ အကောင့်ကို သေချာရွေးပါ။ တခြားအကောင့်ဆီ ပြောင်းချိတ်ခွင့် မရှိပါ။ Plan မှာ ပါဝင်တဲ့ စက်အရေအတွက်နဲ့ သက်တမ်းအတိုင်း ဆက်သုံးနိုင်ပါတယ်။
 - ကိုယ်ပိုင် KBZPay အတွက် ပြေစာတင်ပြီးနောက် ဆိုင်က ငွေဝင်တာကို စစ်ပြီး အတည်ပြုမှ Key ရပါမယ်။ အတည်ပြုနေဆဲမှာ ငွေထပ်မလွှဲပါနဲ့။
 
-<img src="Login.png" width="235" alt="Login"> <img src="Profile.png" width="235" alt="Profile"> <img src="MyPlans.png" width="235" alt="My Plans">
+<img src="Profile.png" width="235" alt="Profile">
 
-ဤပုံတွေမှာ စမ်းသပ်အကောင့်နဲ့ နမူနာ Order တွေ သုံးထားပါတယ်။ လက်ရှိစျေးနှုန်းကို App ထဲမှာ စစ်ပါ။
+ဤပုံမှာ နမူနာအကောင့်ကို အသုံးပြုထားပါတယ်။
 
 ## App ထဲမှာ Free Key ယူရန်
 
-Android သုံးရင် [Free Key ဖွင့်ရန်](https://dailyfreevpn.com/free.html#daily) ကို နှိပ်ပါ။ Telegram မှာ **Android App ဒေါင်းရန်** ကိုနှိပ်ပြီး Install လုပ်ပါ။ App ရှိပြီးသားဆိုရင် Update လုပ်ပြီး **App ထဲမှာ Free Key ယူရန်** ကို နှိပ်ပါ။ Browser ဖွင့်လာရင် App ခလုတ်ကို ထပ်နှိပ်နိုင်ပါတယ်။ လင့်ခ်ဖွင့်ကြည့်ရုံနဲ့ အစမ်းသက်တမ်း မစပါ။
+Android မှာ [DailyFreeVPN ကို ဒေါင်းလုဒ်လုပ်ပါ](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk)။ ထည့်ထားပြီးသားဆိုရင် [Free Key ဖွင့်ရန်](https://dailyfreevpn.com/free.html#daily) ကို နှိပ်ပါ။ Browser ပွင့်လာရင် **App ထဲမှာ Free Key ယူရန်** ကို နှိပ်ပါ။ လင့်ခ်ဖွင့်ကြည့်ရုံနဲ့ အစမ်းသက်တမ်း မစပါ။
 
 
 1. **Free Key** ကို နှိပ်ပြီး **နေ့စဉ် 1 GB အခမဲ့** သို့မဟုတ် **Unlimited ၁ ရက် စမ်းရန်** ကို ရွေးပါ။
@@ -130,12 +130,16 @@ Android သုံးရင် [Free Key ဖွင့်ရန်](https://dailyf
 4. Android App၊ [Website](https://dailyfreevpn.com/free.html) နဲ့ Telegram မှာ တူညီတဲ့ Email ကို အတည်ပြုပါ။ Email တစ်ခုအတွက် မြန်မာစံတော်ချိန်အရ တစ်ရက် 1 GB တစ်ကြိမ်နဲ့ Unlimited ၂၄ နာရီ အစမ်း တစ်ကြိမ် ရနိုင်ပါတယ်။ လမ်းကြောင်းပြောင်းပြီး ထပ်မထုတ်နိုင်ပါ။ Key ရတဲ့ App သို့မဟုတ် Browser မှာပဲ ပြန်ယူပါ။ App ဖြုတ်ပြီး ပြန်တင်ရင် မူလ Email ကို အတည်ပြုပါ။ စက်အမှတ် မပြောင်းသေးရင် သက်တမ်းရှိတဲ့ ဒီနေ့ရဲ့ Key ဒါမှမဟုတ် အစမ်း Key ကို ပြန်ရနိုင်ပါတယ်။ Browser ဒေတာ ရှင်းရင် သိမ်းထားတဲ့ Key ပျောက်နိုင်ပါတယ်။
 5. ဝယ်ယူဖို့ **Plan ဝယ်ရန်** ကို နှိပ်ပါ။ ဆိုင်က ငွေလွှဲမှု အတည်ပြုပြီးမှ **My Plans** မှာ Key ရပါမယ်။ App ထဲကနေ အခမဲ့ Key ယူတာနဲ့ Plan ဝယ်တာအတွက် Telegram မလိုပါ။
 
-iPhone နဲ့ ကွန်ပျူတာ သုံးသူတွေ [Website](https://dailyfreevpn.com/free.html) မှာ Email အတည်ပြုပြီး Outline Key ကို ယူနိုင်ပါတယ်။ Telegram မှာ ယူချင်ရင် ကိုယ်တိုင်တောင်းထားတဲ့ လင့်ခ်မှာ အတည်ပြုပြီး ၃ မိနစ်အတွင်း မူလ Plan ကို ပြန်နှိပ်ပါ။
+**iPhone၊ iPad နဲ့ ကွန်ပျူတာ** မှာ [Website](https://dailyfreevpn.com/#/daily) သို့မဟုတ် [Telegram Mini App](https://t.me/dailyfreevpn_bot) ကို ဖွင့်ပါ။ အခမဲ့၊ ၂၄ နာရီ အစမ်းနဲ့ အခပေး Plan တွေအတွက် **Outline** သို့မဟုတ် **VLESS** ကို ရွေးပြီး သက်ဆိုင်ရာ App မှာ ထည့်သုံးပါ။ အခမဲ့နဲ့ အစမ်း Key ထုတ်ပြီးရင် အမျိုးအစား ပြောင်းလို့မရပါ။ အခပေး Plan တစ်ခုမှာ ပါတဲ့ စက်အားလုံးအတွက် အမျိုးအစားတစ်မျိုးတည်း ရွေးရပြီး ဈေးနှုန်း တူပါတယ်။
+
+On iPhone, iPad or desktop, choose **Outline** or **VLESS** on the website or in the Telegram Mini App. Select the type before claiming a free or trial key. Paid plans use one type for all devices at the same price.
+
+在 iPhone、iPad 或电脑上，可通过网站或 Telegram 小程序选择 **Outline** 或 **VLESS**。免费或试用密钥领取后不能更换类型。付费套餐内的所有设备使用同一种类型，两种类型价格相同。
 
 ## ယခင် Telegram အမှာစာများ
 
-1. မိမိ [Bot စကားဝိုင်း](https://t.me/dailyfreevpn_bot?start=link) ထဲမှာ **/link** ပို့ပါ။
-2. **ကုဒ်ကူးရန်** နှိပ်ပြီး Android App မှာ **My Plans → Telegram အမှာစာဟောင်း ချိတ်ရန်** ကို ဖွင့်ပါ။ Website သို့မဟုတ် Bot မှာဆိုရင် **အကောင့်ချိတ်ရန်** ကို ဖွင့်ပါ။ မူလ Email နဲ့ အတည်ပြုဝင်ပြီး Account ID ကို စစ်ပါ။
+1. [Telegram Bot](https://t.me/dailyfreevpn_bot) မှာ **/start** ကို နှိပ်ပြီး ဘာသာစကား ရွေးပါ။ **အရင်ဝယ်ထားတဲ့ Plan ပြန်ယူရန်** ကို နှိပ်ပါ။
+2. **ကုဒ်ကူးရန်** ကို နှိပ်ပြီး **ကုဒ်ထည့်ရန်** ကို ဖွင့်ပါ။ Android App မှာဆိုရင် **My Plans → Telegram အမှာစာဟောင်း ချိတ်ရန်** ကို ဖွင့်ပါ။ မူလ Email နဲ့ ဝင်ပြီး Account ID ကို စစ်ပါ။
 3. မိမိကုဒ်ကို ၅ မိနစ်အတွင်း ဖြည့်ပါ။ ချိတ်ပြီးသား အမှာစာကို အခြားအကောင့်ဆီ ပြောင်းလို့မရပါ။ **/oldkey** ဖြင့်လည်း အရင်ကရခဲ့တဲ့ Key ကို ပြန်ကြည့်နိုင်ပါတယ်။
 
 ## လိုင်းစစ်ရန်
@@ -195,12 +199,14 @@ Use the language menu in the upper right to switch between Burmese, English and 
 - The encrypted image is removed from the delivery queue after delivery or after 24 hours. The encrypted OCR record is kept for 90 days. This does not remove copies already delivered to Telegram or the shop’s order history.
 - Orders placed in any of the three shops require a verified account. Earlier guest receipts remain available for linking on their original device. In the Android app, open **My Plans → Link earlier Telegram orders**. A Telegram linking code expires in five minutes. Use it only inside your own signed-in account.
 - The website uses a secure session cookie for up to seven days and a browser identifier for claim limits. Each browser signs in separately. Use the original browser or Android installation to reopen a free grant.
-- The optional display name is saved on the server. The last verified address is encrypted on this phone for account recovery, including after logout. Clearing app data removes it and any remaining guest receipts. Google sign-in uses SHINGRA’s existing Google authorization service in the system browser. A separate cookie and a short-lived confirmation code bind the sign-in to this installation. The VPN service associates a verified Gmail address and a provider subject digest with the VPN account. It never reads SHINGRA account data.
+- The optional display name is saved on the server. The last verified address is encrypted on this phone for account recovery, including after logout. Clearing app data removes it and any remaining guest receipts. Google sign-in opens the system browser. Check for the DailyFreeVPN name and DF logo, then select your original Gmail account. If the app does not reopen, enter the eight-digit code from the browser in the app within two minutes. DailyFreeVPN uses the verified address and a keyed identifier to link your account. It does not request access to your inbox or contacts.
 - Purchase, payment instructions, order history and help use Android controls. Recovery opens the website in your browser. Telegram, wallet and support links use external apps.
 
 [Website privacy policy](https://dailyfreevpn.com/shop-privacy.html) · [Terms](https://dailyfreevpn.com/shop-terms.html) · [Support](mailto:support@dailyfreevpn.com)
 
 ## Android compatibility checks
+
+Version 2.9.3 was installed over 2.9.2 on an Android 14 emulator. Verified Android links opened the app. Outline and VLESS test connections carried traffic in the background. The VPN recovered after simulated Wi-Fi and mobile network changes and stayed off after a manual disconnect and restart. Google showed the DailyFreeVPN name and logo. Physical phones and Myanmar carrier networks were not tested in this run.
 
 Android v2.8.0 was installed over 2.7.2, followed by v2.8.1, v2.9.0, v2.9.1 and v2.9.2 on an Android 14 emulator. Two synthetic accounts exercised invitations, joining and removal in a separate test APK. Local Xray checks verified replacement credentials and rejection of earlier credentials. Monthly and yearly prices were checked against the live catalog. Checkout, approvals and numbered keys were tested with simulated payments and servers. Physical devices and mobile networks can differ.
 
@@ -214,7 +220,7 @@ Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 
 ## Verify the download
 
-- Android package `com.dailyfreevpn.shop` (version code 16)
+- Android package `com.dailyfreevpn.shop` (version code 18)
 - Universal APK (GitHub and dailyfreevpn.com) SHA-256 `9b84c9c4f80dc5f40dd2d167fb6d95640f5bd12c3c51a8bcb665e67052b8c025`
 - ARM APK SHA-256 `aa5b85354784bfaeeb487ecdcc61739d36f635e352e07c71fb27571a1b2f0888`
 - Intel APK SHA-256 `6ee9879832518147bc72cc7862f2bf7e6bfb0374746946ee35c158688e7d81bf`
