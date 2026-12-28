@@ -1,0 +1,58 @@
+name: Publish DailyFreeVPN Android 2.9.2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-292.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'njangzaumun/DailyFreeVPN-Android' && github.event.before == 'fec8e96bb374fc6c57d63efe8626e2e6bd6534a7'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify and update three Android downloads together
+        shell: bash
+        working-directory: downloads
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS
+          fetch_package() {
+            local source="$1" target="$2" checksum="$3"
+            test -f "$target" && test ! -L "$target"
+            curl --fail --silent --show-error --proto '=https' --max-time 125 --retry 2 --output "$RUNNER_TEMP/$target" "https://dailyfreevpn.com/downloads/android/17/$source"
+            echo "$checksum  $RUNNER_TEMP/$target" | sha256sum --check
+            mv "$RUNNER_TEMP/$target" "$target"
+            if [[ "$target" == *.apk ]]; then
+              sha256sum "$target" > "$target.sha256"
+              git add -- "$target.sha256"
+            fi
+            git add -- "$target"
+          }
+          fetch_package DailyFreeVPN.apk DailyFreeVPN-Universal.apk 4053ebd32908e84d445c3836613d42a729457b795fb70b257187d9dc2499566d
+          fetch_package DailyFreeVPN-ARM.apk DailyFreeVPN.apk f205fe887124f4c161e3def7e4de440eb20321fff6a3b811359e888528eab6ee
+          fetch_package DailyFreeVPN-Intel.apk DailyFreeVPN-Intel.apk 98a19dec7a663810f6e75f23eea913ee6855a7adf9312494b153b15ec270196e
+          sha256sum DailyFreeVPN*.apk DailyFreeVPN-*.zip DailyFreeVPN-*.tar.gz | LC_ALL=C sort -k2 > SHA256SUMS
+          sha256sum --check SHA256SUMS
+          python3 - <<'PY'
+          from pathlib import Path
+          note="လက်ရှိ App ကို မဖြုတ်ဘဲ v2.9.2 ကို တစ်ကြိမ် ထပ်တင်ပါ။ နောက်ဗားရှင်းထွက်ရင် App ဖွင့်ချိန်မှာ အသိပေးပါမယ်။ **အပ်ဒိတ်လုပ်ရန်** ကို နှိပ်ပြီး Android မှာ **Update** ကို အတည်ပြုပါ။ **နောက်မှ** ကို ရွေးပြီး ဆက်သုံးနိုင်ပါတယ်။\n\nInstall v2.9.2 over your current app once. For future releases, tap **Update** in DailyFreeVPN to download the right APK for your device. If Android prompts you, allow installs from DailyFreeVPN and confirm **Update**. Choose **Later** to keep using the current version.\n\n请直接安装 v2.9.2，无需卸载旧版。以后打开应用时如有新版本，点按**立即更新**即可下载。请按 Android 提示允许 DailyFreeVPN 安装应用并确认更新，也可以选择**稍后**。"
+          for f in [Path('../README.md'),Path('README.md')]:
+              s=f.read_text()
+              assert s.count('## Android 8.0+ · v2.9.1')==1
+              s=s.replace('## Android 8.0+ · v2.9.1','## Android 8.0+ · v2.9.2').replace('APKs are DailyFreeVPN v2.9.1','APKs are DailyFreeVPN v2.9.2').replace('## Android 2.9.1 ·','## Android 2.9.2 ·')
+              s=s.replace('v2.9.0 and v2.9.1 on an Android 14 emulator.', 'v2.9.0, v2.9.1 and v2.9.2 on an Android 14 emulator.')
+              a=s.index('**[⬇ Universal APK')
+              b=s.index('\n',a)
+              s=s[:b]+'\n\n'+note+s[b:]
+              s=s.replace('97ecc90bef3f5bbde1af9dd35f9cebcc37cfc11a039b102d0d262f884832a368','4053ebd32908e84d445c3836613d42a729457b795fb70b257187d9dc2499566d')
+              s=s.replace('14f419dcc55af69bb597efd1447e6f31c8063ce60767f60e8b525f9fc68a312a','f205fe887124f4c161e3def7e4de440eb20321fff6a3b811359e888528eab6ee')
+              s=s.replace('515c216bfd7f5c05f67291b69c861bb76817ffc24cf5bd6b333bfa3cea1fa1c9','98a19dec7a663810f6e75f23eea913ee6855a7adf9312494b153b15ec270196e')
+              f.write_text(s)
+          PY
+          git add -- SHA256SUMS README.md ../README.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Publish Android 2.9.2 with verified in-app updates"
+          git push origin HEAD:refs/heads/main
