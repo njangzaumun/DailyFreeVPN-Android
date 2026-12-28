@@ -1,0 +1,219 @@
+# DailyFreeVPN
+
+## Android 8.0+ · v2.9.1
+
+**[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+**စက်အမျိုးအစား မသိရင် အပေါ်က Universal တစ်ဖိုင်ပဲ ဒေါင်းပါ။** ဖုန်းနဲ့ Tablet အတွက် CPU အမျိုးအစားကို ကိုယ်တိုင်ရွေးဖို့ မလိုပါဘူး။ GitHub မှာ ဒေါင်းမရရင် [Website ကနေ ဒီဖိုင်ကိုပဲ ဒေါင်းနိုင်ပါတယ်](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk)။
+
+**Unsure which APK to choose?** Download Universal above. Install only one APK.
+
+### မြန်မာ · English · 简体中文
+
+Android App ရဲ့ ပင်မစာမျက်နှာ ညာဘက်အပေါ်က ကမ္ဘာလုံးပုံကို နှိပ်ပြီး ဘာသာစကား ရွေးနိုင်ပါတယ်။ လက်ရှိ App ကို မဖြုတ်ဘဲ **Update** တင်ပါ။
+
+**简体中文**　Android 8.0 及以上版本请下载上方的通用版 APK。已安装应用的用户可直接更新。点按首页右上角的地球图标，选择 **简体中文**。在 Windows 或 Linux 上，请在应用右上角的列表中选择语言。
+
+- 点按“免费密钥”，验证邮箱后可领取每日 1 GB 流量或试用一次 24 小时不限流量服务。
+- 点按“购买套餐”，核对收款人和金额，转账后提交付款凭证。管理员确认到账后，应用会自动添加密钥。点按“连接”启动 VPN，点按“断开连接”停止使用。
+- 在“我的套餐”中打开 Plus 或 Family，选择“管理设备和成员”并邀请成员。请将一次性邀请码私下发送给一人。对方使用自己的账户登录，在 15 分钟内选择“使用邀请码加入”。请勿分享登录验证码或密钥。
+
+### စက်ပြောင်းသုံးရန်
+
+[Website](https://dailyfreevpn.com/#/mine)၊ [Telegram Bot](https://t.me/dailyfreevpn_bot) နဲ့ Android App မှာ **တူညီတဲ့ Email** ကို သုံးပါ။ စက်တစ်လုံးစီနဲ့ Browser တစ်ခုစီမှာ ကိုယ်တိုင် အတည်ပြုဝင်ပါ။ တစ်နေရာမှာ ဝယ်ပြီးသားဆိုရင် **My Plans** မှာ ပြန်ဖွင့်ပါ။ ထပ်ဝယ်စရာ မလိုပါ။
+
+| Plan | စက်အရေအတွက် | ၁ လ | ၃ လ | ၆ လ | ၁ နှစ် |
+|---|---:|---:|---:|---:|---:|
+| Personal | ၁ | 3,000 | 8,250 | 15,000 | 27,000 |
+| Plus | ၃ | 7,500 | 20,250 | 37,500 | 67,500 |
+| Family | ၅ | 12,000 | 33,000 | 60,000 | 108,000 |
+
+ဈေးနှုန်းများကို ကျပ်ဖြင့် ဖော်ပြထားပါတယ်။ သက်တမ်း ၃၀၊ ၉၀၊ ၁၈၀၊ ၃၆၅ ရက် ဖြစ်ပြီး ဒေတာ အကန့်အသတ်မရှိပါ။ ငွေမလွှဲမီ လက်ရှိဈေးနှုန်းကို ဝယ်ယူမည့် စာမျက်နှာမှာ ပြန်စစ်ပါ။ စက်တစ်လုံးစီအတွက် မတူတဲ့ နံပါတ်တစ်ခုစီကို ရွေးပါ။
+
+Sign in with the same verified email on Android, on the website and in the Telegram shop. Submit a single receipt and wait for payment approval. Open **My Plans** and choose one numbered key per device. On Android tap **Connect** to start and **Disconnect** to stop. On iOS open the suggested compatible app or import the key. Never share your email code, linking code or VPN key.
+
+### Plus နှင့် Family မျှဝေသုံးရန်
+
+**အကောင့်တစ်ခုစီ သီးသန့် သုံးပါ။** ပိုင်ရှင်က ပထမစက်ကို သုံးပြီး Plus မှာ နောက်ထပ် ၂ ယောက်၊ Family မှာ ၄ ယောက်အထိ ဖိတ်နိုင်ပါတယ်။ Personal က တစ်စက်သုံးဖြစ်ပါတယ်။
+
+1. **ပိုင်ရှင်** က ဝယ်ထားသော Plan → Plus သို့မဟုတ် Family → စက်နှင့် အဖွဲ့ဝင်များ ကို ဖွင့်ပါ။ နံပါတ်လွတ်တစ်ခုအတွက် **အဖွဲ့ဝင် ဖိတ်ရန်** နှိပ်ပြီး ဖိတ်ကုဒ်ကို တစ်ဦးထံသာ သီးသန့် ပို့ပါ။
+2. **လက်ခံသူ** က မိမိ Email ဖြင့် အကောင့်ဝင်ပြီး ဝယ်ထားသော Plan → **ဖိတ်ကုဒ်ဖြင့် ပါဝင်ရန်** တွင် ကုဒ်ထည့်ပါ။ [Website](https://dailyfreevpn.com/#/join) သို့မဟုတ် [Telegram](https://t.me/dailyfreevpn_bot?start=join) မှလည်း လက်ခံနိုင်ပါတယ်။ ဖိတ်ကုဒ်ကို Bot စကားဝိုင်းသို့ မပို့ပါနှင့်။
+3. အဖွဲ့ဝင်တစ်ဦးလျှင် စက်တစ်လုံး၊ ဖိတ်ကုဒ်တစ်ခုလျှင် တစ်ကြိမ်သာ ဖြစ်ပါတယ်။ ၁၅ မိနစ်အတွင်း ထည့်ပါ။ အဖွဲ့ဝင်က ပိုင်ရှင်ရဲ့ ငွေပေးချေမှတ်တမ်းကို မမြင်ရပါ။ ပိုင်ရှင်က အဖွဲ့ဝင်ရဲ့ Account ID ကို မြင်ရပါမယ်။
+4. အဖွဲ့ဝင်ဝင်လာချိန်နှင့် **အဖွဲ့ဝင် ဖြုတ်ရန်** နှိပ်ပြီး အတည်ပြုချိန်တွင် ထိုစက်အတွက် Key အဟောင်းကို အစားထိုးပါမယ်။ မူလ Plan သက်တမ်း မပြောင်းပါ။ Key ပြောင်းလဲမှု မပြီးသေးရင် စက်နှင့် အဖွဲ့ဝင်များ မှ ပြန်စမ်းပါ။
+
+**Sharing a plan** · In **My Plans**, open the plan and choose **Manage devices & members → Invite a member**. Plus includes two invitations beyond the owner, Family four. Each member signs in separately, chooses **Join with invite code** and enters the one-time code within 15 minutes. Give each person a separate code. Keep your own sign-in code private. The owner sees member Account IDs. Joining or removing a member replaces only the key for that device. Device 1 stays with the owner.
+
+<img src="Members.png" width="235" alt="Device management"> <img src="Join.png" width="235" alt="Join with a code"> <img src="Shared.png" width="235" alt="Shared plan">
+
+These screens use synthetic accounts in an isolated Android test build.
+
+### ဘယ်ဖိုင်ကို ရွေးရမလဲ
+
+| APK ဒေါင်းရန် | သင့်စက်နဲ့ ကိုက်ညီတဲ့ဖိုင် |
+| --- | --- |
+| **[Universal · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)** | **အကြံပြုဖိုင်** · ARM နဲ့ Intel နှစ်မျိုးလုံး၊ 32-bit နဲ့ 64-bit ပါပါတယ်။ |
+| [ARM · 23.8 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN.apk) | Android ဖုန်းနဲ့ Tablet အများစုမှာ သုံးတဲ့ ARMv7 သို့မဟုတ် ARM64 ဖြစ်မှ ရွေးပါ။ |
+| [Intel / AMD · 26.0 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Intel.apk) | x86 သို့မဟုတ် x86_64 သုံးတဲ့ Android စက်အတွက်ပါ။ |
+
+**ဘာကြောင့် MB ကွာတာလဲ။** Universal မှာ စက်အမျိုးအစား လေးမျိုးအတွက် လိုအပ်တဲ့ VPN ဖိုင်တွေ ပါပါတယ်။ Android က ကိုယ့်စက်နဲ့ ကိုက်ညီတဲ့ဖိုင်ကို ရွေးသုံးပါတယ်။ ARM နဲ့ Intel ဖိုင်တွေမှာ သက်ဆိုင်ရာ စက်အတွက်ပဲ ထည့်ထားလို့ ဒေါင်းလုဒ်ဒေတာ သက်သာပါတယ်။ ဗားရှင်း၊ မျက်နှာပြင်၊ Free Key နဲ့ Premium လုပ်ဆောင်ချက်တွေ အတူတူပါပဲ။
+
+**ထည့်သွင်းနည်း** · ဒေါင်းပြီးတဲ့ APK ကိုဖွင့်ပြီး **Install** ကိုနှိပ်ပါ။ မူလ App ရှိပြီးသားဆိုရင် **Update** ကိုနှိပ်ပါ။ ဖိုင်ငယ်နဲ့ စက်မကိုက်ရင် မူလ App ကို မဖြုတ်ဘဲ Universal ကို စမ်းပါ။ Android 8.0 နဲ့အထက်၊ APK ထည့်ခွင့်နဲ့ VPN ခွင့်ပြုချက် လိုပါတယ်။
+
+**Laptop / PC** · Windows နဲ့ Linux အတွက် [Desktop ဖိုင်များ](#desktop) ကို ရွေးပါ။ Chromebook မှာ Android App နဲ့ ပြင်ပ APK ထည့်ခွင့်ရှိမှ APK သုံးနိုင်ပါတယ်။ iPhone နဲ့ iPad မှာ APK ထည့်လို့ မရပါဘူး။
+
+<details>
+<summary>English · File sizes, compatibility and installation</summary>
+
+All three APKs are DailyFreeVPN v2.9.1 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+
+- **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
+- **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
+- **Intel / AMD · 26.0 MB** — x86 and x86_64 devices running Android.
+
+Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is incompatible, try Universal without removing the existing app. Requires Android 8.0 or later, permission to install the APK, and permission to use a VPN. For Windows or Linux, use [Desktop](#desktop).
+
+</details>
+
+[SHA-256 စစ်ဆေးရန်](downloads/SHA256SUMS) · [Telegram မှာ ထည့်နည်းကြည့်ရန်](https://t.me/dailyfreevpn_bot?start=android) · [VPN ဆိုင်](https://dailyfreevpn.com/)
+
+<img src="Connect.png" width="245" alt="နမူနာ Plan အသင့်ဖြစ်ပြီး VPN ပိတ်ထားစဉ်"> <img src="Connected.png" width="245" alt="Connect နှိပ်ပြီး VPN ချိတ်ထားစဉ်"> <img src="Home.png" width="245" alt="Free Key ရွေးရန်">
+
+<img src="Tablet.png" width="640" alt="Android Tablet စမ်းသပ်ချိတ်ဆက်ပုံ">
+
+## Android 2.9.1 · အသုံးပြုစည်းကမ်းများ
+
+**အကူအညီ → အသုံးပြုစည်းကမ်းများ** မှာ အခမဲ့နဲ့ အစမ်းသုံးခွင့်၊ Plan နဲ့ စက်ကန့်သတ်ချက်၊ ငွေပေးချေမှု၊ Plan ပြန်ယူနည်း၊ ငွေပြန်အမ်းမှု၊ အကောင့်လုံခြုံရေးနဲ့ အသုံးပြုရာမှာ လိုက်နာရမယ့်အချက်တွေကို အင်တာနက်မလိုဘဲ ဖတ်နိုင်ပါတယ်။ အခမဲ့ Key ယူတဲ့အခါ၊ Plan ဝယ်တဲ့အခါနဲ့ ပြေစာတင်တဲ့အခါမှာလည်း သက်ဆိုင်ရာ စည်းကမ်းတွေကို တိုက်ရိုက်ဖတ်နိုင်ပါတယ်။
+
+Open **Help → Usage rules** to read all seven topics offline in English, Burmese or Simplified Chinese. Free Key, Buy plan, checkout, My Plans and Profile also link directly to the relevant rules. Updating from 2.7.2 does not require uninstalling the app.
+
+<img src="Rules.png" width="540" alt="DailyFreeVPN အသုံးပြုစည်းကမ်းများ · Usage rules in Myanmar and English">
+
+## ဘာသာစကား ရွေးချယ်ရန် · Language
+
+ပင်မစာမျက်နှာ ညာဘက်အပေါ်ရှိ ကမ္ဘာလုံးပုံကို နှိပ်ပြီး **မြန်မာ**၊ **English** သို့မဟုတ် **简体中文** ကို ရွေးချယ်ပါ။ အကောင့်ဝင်ရန် မလိုပါ။ ဘာသာစကား ပြောင်းလဲခြင်းကြောင့် VPN ချိတ်ဆက်မှုနှင့် Plan အချက်အလက်များ မပြောင်းလဲပါ။
+
+Tap the globe at the top of the home screen and select **မြန်မာ**, **English** or **简体中文**. Your selection is saved on this device. The app adds your key automatically. Tap **Connect** to start the VPN and **Disconnect** to stop it. Reopening the app leaves a disconnected VPN off.
+
+<img src="Language.png" width="245" alt="မြန်မာ / English / 简体中文"> <img src="Chinese.png" width="245" alt="简体中文主屏幕"> <img src="ChinesePlans.png" width="245" alt="购买套餐">
+
+## Account နဲ့ My Plans
+
+ပင်မစာမျက်နှာ ညာဘက်အပေါ်က လူပုံကို နှိပ်ပါ။ **Create account** နဲ့ ပထမဆုံး အကောင့်ဖွင့်ပါ။ ရှိပြီးသားဆိုရင် **Sign in** ကို ရွေးပြီး မူလ Email နဲ့ OTP အတည်ပြုပါ။ စကားဝှက် မလိုပါ။ အကောင့်မေ့ရင် **Sign in → အကောင့်မေ့နေပါသလား** ကို နှိပ်ပါ။ မူလ Email ကို လက်ခံနိုင်ဖို့ လိုပါတယ်။
+
+**Sign in with Google** ကို ရွေးရင် Browser မှာ Gmail ကို ရွေးပါ။ Google ခွင့်ပြုချက်မှာ SHINGRA လို့ ပေါ်နိုင်ပါတယ်။ DailyFreeVPN နဲ့ SHINGRA အကောင့်တွေ သီးခြားဖြစ်ပါတယ်။ Browser ကနေ App ပြန်ဖွင့်ပါ။ အလိုအလျောက် မပွင့်ရင် ပြထားတဲ့ ကုဒ် ၈ လုံးကို ၂ မိနစ်အတွင်း App ထဲမှာ ထည့်ပါ။ ကိုယ့် Gmail ဟုတ်မဟုတ် စစ်ပြီး အတည်ပြုပါ။ မအောင်မြင်ရင် မူလ Email OTP နဲ့ ဝင်နိုင်ပါတယ်။
+
+- **Profile** မှာ အမည်ပြင်၊ Account ID ကူးနိုင်ပါတယ်။ မူလစက်မှာ တခြား Email နဲ့ Free Key ပြောင်းယူလို့မရပါ။
+- VPN စတင်ရန် **ချိတ်ဆက်ရန် (Connect)** ကို နှိပ်ပါ။ ရပ်တန့်ရန် **ဖြုတ်ရန် (Disconnect)** ကို နှိပ်ပါ။ သိမ်းဆည်းထားသော Key ကို သက်တမ်းအတွင်း ပြန်လည်အသုံးပြုနိုင်သည်။
+- **My Plans** မှာ အကောင့်ဝင်ပြီး သုံးနေရာလုံးက ဝယ်ယူထားတဲ့ Order တွေ ပြန်တွေ့နိုင်ပါတယ်။ အရင် Order တွေကို မူလဖုန်းရဲ့ **ဒီ Order ကို ချိတ်ရန်** ကနေ တစ်ခုချင်း ချိတ်နိုင်ပါတယ်။ အကောင့်ကို သေချာရွေးပါ။ တခြားအကောင့်ဆီ ပြောင်းချိတ်ခွင့် မရှိပါ။ Plan မှာ ပါဝင်တဲ့ စက်အရေအတွက်နဲ့ သက်တမ်းအတိုင်း ဆက်သုံးနိုင်ပါတယ်။
+- ကိုယ်ပိုင် KBZPay အတွက် ပြေစာတင်ပြီးနောက် ဆိုင်က ငွေဝင်တာကို စစ်ပြီး အတည်ပြုမှ Key ရပါမယ်။ အတည်ပြုနေဆဲမှာ ငွေထပ်မလွှဲပါနဲ့။
+
+<img src="Login.png" width="235" alt="Login"> <img src="Profile.png" width="235" alt="Profile"> <img src="MyPlans.png" width="235" alt="My Plans">
+
+ဤပုံတွေမှာ စမ်းသပ်အကောင့်နဲ့ နမူနာ Order တွေ သုံးထားပါတယ်။ လက်ရှိစျေးနှုန်းကို App ထဲမှာ စစ်ပါ။
+
+## App ထဲမှာ Free Key ယူရန်
+
+Android သုံးရင် [Free Key ဖွင့်ရန်](https://dailyfreevpn.com/free.html#daily) ကို နှိပ်ပါ။ Telegram မှာ **Android App ဒေါင်းရန်** ကိုနှိပ်ပြီး Install လုပ်ပါ။ App ရှိပြီးသားဆိုရင် Update လုပ်ပြီး **App ထဲမှာ Free Key ယူရန်** ကို နှိပ်ပါ။ Browser ဖွင့်လာရင် App ခလုတ်ကို ထပ်နှိပ်နိုင်ပါတယ်။ လင့်ခ်ဖွင့်ကြည့်ရုံနဲ့ အစမ်းသက်တမ်း မစပါ။
+
+
+1. **Free Key** ကို နှိပ်ပြီး **နေ့စဉ် 1 GB အခမဲ့** သို့မဟုတ် **Unlimited ၁ ရက် စမ်းရန်** ကို ရွေးပါ။
+2. ပထမအကြိမ်မှာ Create account ကို ရွေးပြီး Email ထည့်ပါ။ **OTP ပို့ရန် (Send code)** ကို နှိပ်ပါ။ Email ထဲက OTP ၆ လုံးကို ၅ မိနစ်အတွင်း ထည့်ပါ။ OTP ကို မည်သူ့ကိုမှ မပေးပါနဲ့။
+3. အခမဲ့ Key နှင့် အစမ်း Key များကို App က အလိုအလျောက် ထည့်သွင်းပေးသည်။ **Connect** နှိပ်ပြီး Android ၏ VPN ခွင့်ပြုချက်ကို **OK** နှိပ်၍ အတည်ပြုပါ။
+4. Android App၊ [Website](https://dailyfreevpn.com/free.html) နဲ့ Telegram မှာ တူညီတဲ့ Email ကို အတည်ပြုပါ။ Email တစ်ခုအတွက် မြန်မာစံတော်ချိန်အရ တစ်ရက် 1 GB တစ်ကြိမ်နဲ့ Unlimited ၂၄ နာရီ အစမ်း တစ်ကြိမ် ရနိုင်ပါတယ်။ လမ်းကြောင်းပြောင်းပြီး ထပ်မထုတ်နိုင်ပါ။ Key ရတဲ့ App သို့မဟုတ် Browser မှာပဲ ပြန်ယူပါ။ App ဖြုတ်ပြီး ပြန်တင်ရင် မူလ Email ကို အတည်ပြုပါ။ စက်အမှတ် မပြောင်းသေးရင် သက်တမ်းရှိတဲ့ ဒီနေ့ရဲ့ Key ဒါမှမဟုတ် အစမ်း Key ကို ပြန်ရနိုင်ပါတယ်။ Browser ဒေတာ ရှင်းရင် သိမ်းထားတဲ့ Key ပျောက်နိုင်ပါတယ်။
+5. ဝယ်ယူဖို့ **Plan ဝယ်ရန်** ကို နှိပ်ပါ။ ဆိုင်က ငွေလွှဲမှု အတည်ပြုပြီးမှ **My Plans** မှာ Key ရပါမယ်။ App ထဲကနေ အခမဲ့ Key ယူတာနဲ့ Plan ဝယ်တာအတွက် Telegram မလိုပါ။
+
+iPhone နဲ့ ကွန်ပျူတာ သုံးသူတွေ [Website](https://dailyfreevpn.com/free.html) မှာ Email အတည်ပြုပြီး Outline Key ကို ယူနိုင်ပါတယ်။ Telegram မှာ ယူချင်ရင် ကိုယ်တိုင်တောင်းထားတဲ့ လင့်ခ်မှာ အတည်ပြုပြီး ၃ မိနစ်အတွင်း မူလ Plan ကို ပြန်နှိပ်ပါ။
+
+## ယခင် Telegram အမှာစာများ
+
+1. မိမိ [Bot စကားဝိုင်း](https://t.me/dailyfreevpn_bot?start=link) ထဲမှာ **/link** ပို့ပါ။
+2. **ကုဒ်ကူးရန်** နှိပ်ပြီး Android App မှာ **My Plans → Telegram အမှာစာဟောင်း ချိတ်ရန်** ကို ဖွင့်ပါ။ Website သို့မဟုတ် Bot မှာဆိုရင် **အကောင့်ချိတ်ရန်** ကို ဖွင့်ပါ။ မူလ Email နဲ့ အတည်ပြုဝင်ပြီး Account ID ကို စစ်ပါ။
+3. မိမိကုဒ်ကို ၅ မိနစ်အတွင်း ဖြည့်ပါ။ ချိတ်ပြီးသား အမှာစာကို အခြားအကောင့်ဆီ ပြောင်းလို့မရပါ။ **/oldkey** ဖြင့်လည်း အရင်ကရခဲ့တဲ့ Key ကို ပြန်ကြည့်နိုင်ပါတယ်။
+
+## လိုင်းစစ်ရန်
+
+VPN ချိတ်ပြီး ညာဘက်အပေါ်က **လိုင်းစစ်ရန်** ကို နှိပ်ပါ။ စမ်းသပ်ရလဒ်ကို အလိုအလျောက် မပို့ပါ။ Key နဲ့ PIN ကို သီးသန့်ထားပါ။
+
+<img src="NetworkTest.png" width="230" alt="VPN test"> <img src="Mobile.png" width="230" alt="Mobile data"> <img src="Waiting.png" width="230" alt="Offline">
+
+## Desktop
+
+**DailyFreeVPN Desktop 1.0.1 beta** · [SHA-256 checksums](downloads/SHA256SUMS)
+
+| Laptop / PC | Intel / AMD 64-bit | ARM 64-bit | 32-bit |
+|---|---|---|---|
+| Windows 10 / 11 | [Windows x64 ZIP](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Windows-x64.zip) | [Windows ARM64 ZIP](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Windows-ARM64.zip) | [Windows x86 ZIP](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Windows-x86.zip) |
+| Linux | [Linux x64](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Linux-x64.tar.gz) | [Linux ARM64](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Linux-ARM64.tar.gz) | [x86](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Linux-x86.tar.gz) · [ARMv7](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Linux-ARMv7.tar.gz) |
+
+1. Windows မှာ ZIP ကို အပြည့်ဖြည်ပြီး **DailyFreeVPN.exe** ကို ဖွင့်ပါ။ ပါလာတဲ့ **wintun.dll** ကို အတူထားပါ။ Linux မှာ ဖိုင်ဖြည်ပြီး **./DailyFreeVPN** ကို ဖွင့်ပါ။
+2. စက်ထဲက Browser မှာ App ခလုတ်တွေ ပေါ်လာပါမယ်။ Telegram မှာ ရထားတဲ့ Key ဒါမှမဟုတ် DailyFreeVPN Key လင့်ခ်ကို ကူးထည့်ပါ။ ဆာဗာကို စစ်ပြီး **Connect** နှိပ်ပါ။
+3. အသုံးပြုနေစဉ် Browser tab ကို ဖွင့်ထားပါ။ ချက်ချင်းဖြုတ်ရန် **Disconnect**၊ App ပိတ်ရန် **Quit** နှိပ်ပါ။ ခလုတ်တွေပါတဲ့ လိပ်စာကို အခြားသူထံ မပို့ပါနဲ့။
+
+<img src="Desktop.png" width="640" alt="DailyFreeVPN Desktop control panel">
+
+Use the language menu in the upper right to switch between Burmese, English and Simplified Chinese. Desktop builds are unsigned beta releases. Verify the checksum and extract the whole archive before launching. Administrator permission is required for the VPN. Linux requires TUN, systemd-resolved, resolvectl and pkexec or a terminal with sudo. The app serves a private browser interface on a random local loopback port. A suspended or closed tab stops the app after about three minutes. The VPN worker resolves the server hostname before enabling IPv4 and IPv6 routes. More specific routes and local networks may bypass the tunnel. A TLS check at startup verifies connectivity. There is no kill switch. See the included README and notices. Windows and ARM hardware have not been tested.
+
+## App ထဲမှာ Plan ဝယ်ရန်
+
+1. **Plan ဝယ်ရန်** မှာ သက်တမ်းနဲ့ Personal၊ Plus သို့မဟုတ် Family ကို ရွေးပြီး အကောင့်ဝင်ပါ။
+2. ငွေပေးချေမယ့် နည်းလမ်းကို ရွေးပြီး လက်ခံသူနဲ့ ပမာဏကို စစ်ပါ။ သက်ဆိုင်ရာ ငွေပေးချေမှု App ကနေ လွှဲပါ။
+3. App ကို ပြန်ဖွင့်ပြီး **စလစ်ပုံ ရွေးရန်** ကို နှိပ်ပါ။ ပမာဏနဲ့ ငွေလွှဲနံပါတ် အပြည့်ပါတဲ့ ပုံတစ်ပုံကို စစ်ပြီး **စလစ်ပို့ရန်** ကို နှိပ်ပါ။ ပုံကို ဆိုင်ရဲ့ Telegram Admin ဆီ ပို့ပါမယ်။ ငွေပေးချေမှု PIN နဲ့ OTP မပါစေပါနဲ့။
+4. ဆိုင်က ငွေဝင်ကြောင်း အတည်ပြုပေးရင် App က Key ကို ထည့်ပေးပါမယ်။ App ပိတ်ထားရင် ၂၄ နာရီအတွင်း ပြန်ဖွင့်ပါ။ **Connect** နှိပ်မှ VPN ချိတ်ပါမယ်။ အရင်က ကိုယ်တိုင်ထည့်ထားတဲ့ Key ကို အစားထိုးဖို့ အတည်ပြုချက် တောင်းနိုင်ပါတယ်။ **Recovery PIN** ကို သီးသန့်သိမ်းပါ။
+5. App ပိတ်ထားရင် ပင်မစာမျက်နှာက **My Plans** ကနေ ပြန်စစ်ပါ။ Order လက်ခံရရှိမှု မသေချာရင် ငွေထပ်မလွှဲဘဲ Support ကို ဆက်သွယ်ပါ။
+
+<img src="Plans.png" width="245" alt="Monthly plans"> <img src="AnnualPlans.png" width="245" alt="Annual plans">
+
+## အခြားအသုံးပြုပုံ
+
+- Key ရှိပြီးသားဆိုရင် **VPN Key ထည့်ရန်** ကိုနှိပ်ပြီး Key အပြည့်အစုံကို **Key ကူးထည့်ရန်** လုပ်ပါ။ **Save** နှိပ်ပြီး **Connect** ကို နှိပ်ပါ။
+- **My Plans** မှာ ဖုန်းထဲက Order အခြေအနေ ကြည့်နိုင်ပါတယ်။ သိမ်းထားတဲ့ Key ပျောက်သွားရင် **ပျောက်သွားတဲ့ Key ပြန်ရှာရန်** ကိုနှိပ်ပြီး Website မှာ ပြန်ရှာနိုင်ပါတယ်။
+- ဆက်သွယ်ရန် လင့်တွေကို **အကူအညီ** ထဲမှာ ထည့်ထားပါတယ်။
+- ဖြုတ်လိုရင် **Disconnect** ကို နှိပ်ပါ။ Key ပြောင်းရန် သို့မဟုတ် ဖျက်ရန် VPN ဖြုတ်ပြီး Key ကတ်ကို နှိပ်ပါ။
+
+အလုပ်လုပ်နေတဲ့ ဆာဗာနဲ့ သက်တမ်းရှိတဲ့ Key လိုပါတယ်။ စမ်းသပ်ပုံထဲက လိပ်စာဟာ ဥပမာသာ ဖြစ်ပါတယ်။ ချိတ်မရရင် အင်တာနက်၊ Key သက်တမ်း၊ အသုံးပြုနိုင်တဲ့ ဒေတာပမာဏနဲ့ ဆာဗာ အခြေအနေကို စစ်ပါ။ Key၊ Recovery PIN သို့မဟုတ် ငွေလွှဲပြေစာကို GitHub မှာ မတင်ပါနဲ့။
+
+## Connection and privacy
+
+- The optional free service uses email verification. The server keeps a keyed digest of the normalized email and a binding to the browser or a hash derived from the Android app-scoped ID. It checks both a device or browser allowance and one daily grant and one lifetime trial per verified address across the app, website and linked Telegram account. The email provider processes the address to deliver a six-digit code. Codes expire after five minutes. Failed attempts and mail requests are rate limited.
+- A previously unlinked Telegram account can only be matched after verification. Different email accounts are not guaranteed to belong to different people. The app refreshes available usage while the home screen is open. Remaining data is an estimate from the provider.
+
+
+- Telegram key links contain the access key in an encoded URL fragment. Anyone with the link can read the key. Keep the message, link and QR code private. The fallback page reads the fragment in the browser and opens the Android package after a tap. Verify the server before tapping Connect. Confirming replaces the current saved key and switches the active tunnel.
+- The app uses Android VpnService and the bundled Xray core. It accepts a single static Outline/Shadowsocks access key (AES-128-GCM, AES-256-GCM or ChaCha20-Poly1305) or a VLESS UUID over TCP with REALITY or TLS, including Vision. Subscription links, plugins, WebSocket, gRPC and other transports are unsupported.
+- The saved key is encrypted locally using AES-GCM with an Android Keystore key. The input dialog hides it. The app reads clipboard text when you tap the paste button. Anyone with your key may be able to use your service. Keep a separate private copy before clearing data or uninstalling.
+- Android routes other apps' IPv4 and IPv6 traffic into the tunnel. Daily Free VPN itself, including its shop and outbound server connection, uses the underlying network. The VPN supplies 1.1.1.1 and 1.0.0.1 as DNS servers. Use a VPN operator you trust.
+- At startup, after a detected network change and when requested, the app uses the VPN core to send an HTTPS HEAD request to dailyfreevpn.com/android-key.html. The check requires a valid TLS certificate and HTTP 200. No keys, reports or device details are sent in this request. A site outage can prevent startup or cause a failed check. The timer tracks session time. For an independent test of Android traffic, open a fresh page in another app.
+- Transfer funds in your wallet and send one clear receipt with the selected plan and payment method. The shop server reads the receipt locally using OCR. It sends the photo and extracted details to the shop administrator on Telegram. Never upload passwords, PINs or OTPs. The administrator checks incoming funds before approving the order.
+- The encrypted image is removed from the delivery queue after delivery or after 24 hours. The encrypted OCR record is kept for 90 days. This does not remove copies already delivered to Telegram or the shop’s order history.
+- Orders placed in any of the three shops require a verified account. Earlier guest receipts remain available for linking on their original device. In the Android app, open **My Plans → Link earlier Telegram orders**. A Telegram linking code expires in five minutes. Use it only inside your own signed-in account.
+- The website uses a secure session cookie for up to seven days and a browser identifier for claim limits. Each browser signs in separately. Use the original browser or Android installation to reopen a free grant.
+- The optional display name is saved on the server. The last verified address is encrypted on this phone for account recovery, including after logout. Clearing app data removes it and any remaining guest receipts. Google sign-in uses SHINGRA’s existing Google authorization service in the system browser. A separate cookie and a short-lived confirmation code bind the sign-in to this installation. The VPN service associates a verified Gmail address and a provider subject digest with the VPN account. It never reads SHINGRA account data.
+- Purchase, payment instructions, order history and help use Android controls. Recovery opens the website in your browser. Telegram, wallet and support links use external apps.
+
+[Website privacy policy](https://dailyfreevpn.com/shop-privacy.html) · [Terms](https://dailyfreevpn.com/shop-terms.html) · [Support](mailto:support@dailyfreevpn.com)
+
+## Android compatibility checks
+
+Android v2.8.0 was installed over 2.7.2, followed by v2.8.1, v2.9.0 and v2.9.1 on an Android 14 emulator. Two synthetic accounts exercised invitations, joining and removal in a separate test APK. Local Xray checks verified replacement credentials and rejection of earlier credentials. Monthly and yearly prices were checked against the live catalog. Checkout, approvals and numbered keys were tested with simulated payments and servers. Physical devices and mobile networks can differ.
+
+Version 2.7.1 was tested on an Android 14 emulator. A test order and test free and trial keys were used to verify that key delivery and an app restart leave the VPN off. The previous automatic connection setting is ignored. Screenshots of private pages use test fixtures. Live Google sign-in was checked up to the account selection page. No real payment was made. Version 2.6.1 was installed on Android 14 and tested for native navigation from four links. On the Android 14 emulator, data reset and reinstall tests used a separate test package. The 2.6.0 release was tested on an Android 14 emulator. Free and trial VPN connections used the shop server. OTP input and checkout were tested with fixtures. The previous 2.5.0 signed APK was installed on Android 8.0 (x86 phone), Android 14 (x86_64 phone) and Android 16 (x86_64 tablet) emulators. Both Outline and VLESS connected, carried DNS and HTTP traffic in the background, and disconnected. The ARMv7 and ARM64 VPN cores also carried HTTPS traffic in separate emulation tests. Physical phones and vendor-specific VPN restrictions remain untested.
+
+This repository distributes ready-to-install Android, Windows and Linux packages. The native client source is maintained privately. Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
+
+## Verify the download
+
+- Android package `com.dailyfreevpn.shop` (version code 16)
+- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `97ecc90bef3f5bbde1af9dd35f9cebcc37cfc11a039b102d0d262f884832a368`
+- ARM APK SHA-256 `14f419dcc55af69bb597efd1447e6f31c8063ce60767f60e8b525f9fc68a312a`
+- Intel APK SHA-256 `515c216bfd7f5c05f67291b69c861bb76817ffc24cf5bd6b333bfa3cea1fa1c9`
+- Signing certificate SHA-256 `759c7053d25bde438107f65bbe934666991df5ee033e02a69900f7f40a75842c`
+
+## Third-party software
+
+The 64-bit Android packages launch the upstream executables. The 32-bit builds use Go 1.27.5 and NDK r28c to compile the same unmodified source with inlining disabled. The desktop apps use the same version of [Xray-core v26.12.22](https://github.com/XTLS/Xray-core/releases/tag/v26.12.22) as a separate process. Xray-core is available under the [Mozilla Public License 2.0](third_party/Xray-LICENSE). [Source for this version](https://github.com/XTLS/Xray-core/tree/v26.12.22) · [Archive checksums](third_party/checksums)
+
+
+[Third-party notices](third_party/Notices.txt) · [Windows driver](https://www.wintun.net/)
+
+
+[Outfit font license](third_party/Outfit-OFL.txt)

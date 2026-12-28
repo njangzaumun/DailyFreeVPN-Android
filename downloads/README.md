@@ -1,0 +1,85 @@
+# DailyFreeVPN · Downloads
+
+## Android 8.0+ · v2.9.1
+
+**[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+**စက်အမျိုးအစား မသိရင် အပေါ်က Universal တစ်ဖိုင်ပဲ ဒေါင်းပါ။** ဖုန်းနဲ့ Tablet အတွက် CPU အမျိုးအစားကို ကိုယ်တိုင်ရွေးဖို့ မလိုပါဘူး။ GitHub မှာ ဒေါင်းမရရင် [Website ကနေ ဒီဖိုင်ကိုပဲ ဒေါင်းနိုင်ပါတယ်](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk)။
+
+**Unsure which APK to choose?** Download Universal above. Install only one APK.
+
+### မြန်မာ · English · 简体中文
+
+Android App ရဲ့ ပင်မစာမျက်နှာ ညာဘက်အပေါ်က ကမ္ဘာလုံးပုံကို နှိပ်ပြီး ဘာသာစကား ရွေးနိုင်ပါတယ်။ လက်ရှိ App ကို မဖြုတ်ဘဲ **Update** တင်ပါ။
+
+**简体中文**　Android 8.0 及以上版本请下载上方的通用版 APK。已安装应用的用户可直接更新。点按首页右上角的地球图标，选择 **简体中文**。在 Windows 或 Linux 上，请在应用右上角的列表中选择语言。
+
+- 点按“免费密钥”，验证邮箱后可领取每日 1 GB 流量或试用一次 24 小时不限流量服务。
+- 点按“购买套餐”，核对收款人和金额，转账后提交付款凭证。管理员确认到账后，应用会自动添加密钥。点按“连接”启动 VPN，点按“断开连接”停止使用。
+- 在“我的套餐”中打开 Plus 或 Family，选择“管理设备和成员”并邀请成员。请将一次性邀请码私下发送给一人。对方使用自己的账户登录，在 15 分钟内选择“使用邀请码加入”。请勿分享登录验证码或密钥。
+
+### စက်ပြောင်းသုံးရန်
+
+[Website](https://dailyfreevpn.com/#/mine)၊ [Telegram Bot](https://t.me/dailyfreevpn_bot) နဲ့ Android App မှာ **တူညီတဲ့ Email** ကို သုံးပါ။ စက်တစ်လုံးစီနဲ့ Browser တစ်ခုစီမှာ ကိုယ်တိုင် အတည်ပြုဝင်ပါ။ တစ်နေရာမှာ ဝယ်ပြီးသားဆိုရင် **My Plans** မှာ ပြန်ဖွင့်ပါ။ ထပ်ဝယ်စရာ မလိုပါ။
+
+| Plan | စက်အရေအတွက် | ၁ လ | ၃ လ | ၆ လ | ၁ နှစ် |
+|---|---:|---:|---:|---:|---:|
+| Personal | ၁ | 3,000 | 8,250 | 15,000 | 27,000 |
+| Plus | ၃ | 7,500 | 20,250 | 37,500 | 67,500 |
+| Family | ၅ | 12,000 | 33,000 | 60,000 | 108,000 |
+
+ဈေးနှုန်းများကို ကျပ်ဖြင့် ဖော်ပြထားပါတယ်။ သက်တမ်း ၃၀၊ ၉၀၊ ၁၈၀၊ ၃၆၅ ရက် ဖြစ်ပြီး ဒေတာ အကန့်အသတ်မရှိပါ။ ငွေမလွှဲမီ လက်ရှိဈေးနှုန်းကို ဝယ်ယူမည့် စာမျက်နှာမှာ ပြန်စစ်ပါ။ စက်တစ်လုံးစီအတွက် မတူတဲ့ နံပါတ်တစ်ခုစီကို ရွေးပါ။
+
+Sign in with the same verified email on Android, on the website and in the Telegram shop. Submit a single receipt and wait for payment approval. Open **My Plans** and choose one numbered key per device. On Android tap **Connect** to start and **Disconnect** to stop. On iOS open the suggested compatible app or import the key. Never share your email code, linking code or VPN key.
+
+### Plus နှင့် Family မျှဝေသုံးရန်
+
+**အကောင့်တစ်ခုစီ သီးသန့် သုံးပါ။** ပိုင်ရှင်က ပထမစက်ကို သုံးပြီး Plus မှာ နောက်ထပ် ၂ ယောက်၊ Family မှာ ၄ ယောက်အထိ ဖိတ်နိုင်ပါတယ်။ Personal က တစ်စက်သုံးဖြစ်ပါတယ်။
+
+1. **ပိုင်ရှင်** က ဝယ်ထားသော Plan → Plus သို့မဟုတ် Family → စက်နှင့် အဖွဲ့ဝင်များ ကို ဖွင့်ပါ။ နံပါတ်လွတ်တစ်ခုအတွက် **အဖွဲ့ဝင် ဖိတ်ရန်** နှိပ်ပြီး ဖိတ်ကုဒ်ကို တစ်ဦးထံသာ သီးသန့် ပို့ပါ။
+2. **လက်ခံသူ** က မိမိ Email ဖြင့် အကောင့်ဝင်ပြီး ဝယ်ထားသော Plan → **ဖိတ်ကုဒ်ဖြင့် ပါဝင်ရန်** တွင် ကုဒ်ထည့်ပါ။ [Website](https://dailyfreevpn.com/#/join) သို့မဟုတ် [Telegram](https://t.me/dailyfreevpn_bot?start=join) မှလည်း လက်ခံနိုင်ပါတယ်။ ဖိတ်ကုဒ်ကို Bot စကားဝိုင်းသို့ မပို့ပါနှင့်။
+3. အဖွဲ့ဝင်တစ်ဦးလျှင် စက်တစ်လုံး၊ ဖိတ်ကုဒ်တစ်ခုလျှင် တစ်ကြိမ်သာ ဖြစ်ပါတယ်။ ၁၅ မိနစ်အတွင်း ထည့်ပါ။ အဖွဲ့ဝင်က ပိုင်ရှင်ရဲ့ ငွေပေးချေမှတ်တမ်းကို မမြင်ရပါ။ ပိုင်ရှင်က အဖွဲ့ဝင်ရဲ့ Account ID ကို မြင်ရပါမယ်။
+4. အဖွဲ့ဝင်ဝင်လာချိန်နှင့် **အဖွဲ့ဝင် ဖြုတ်ရန်** နှိပ်ပြီး အတည်ပြုချိန်တွင် ထိုစက်အတွက် Key အဟောင်းကို အစားထိုးပါမယ်။ မူလ Plan သက်တမ်း မပြောင်းပါ။ Key ပြောင်းလဲမှု မပြီးသေးရင် စက်နှင့် အဖွဲ့ဝင်များ မှ ပြန်စမ်းပါ။
+
+**Sharing a plan** · In **My Plans**, open the plan and choose **Manage devices & members → Invite a member**. Plus includes two invitations beyond the owner, Family four. Each member signs in separately, chooses **Join with invite code** and enters the one-time code within 15 minutes. Give each person a separate code. Keep your own sign-in code private. The owner sees member Account IDs. Joining or removing a member replaces only the key for that device. Device 1 stays with the owner.
+
+### ဘယ်ဖိုင်ကို ရွေးရမလဲ
+
+| APK ဒေါင်းရန် | သင့်စက်နဲ့ ကိုက်ညီတဲ့ဖိုင် |
+| --- | --- |
+| **[Universal · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)** | **အကြံပြုဖိုင်** · ARM နဲ့ Intel နှစ်မျိုးလုံး၊ 32-bit နဲ့ 64-bit ပါပါတယ်။ |
+| [ARM · 23.8 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN.apk) | Android ဖုန်းနဲ့ Tablet အများစုမှာ သုံးတဲ့ ARMv7 သို့မဟုတ် ARM64 ဖြစ်မှ ရွေးပါ။ |
+| [Intel / AMD · 26.0 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Intel.apk) | x86 သို့မဟုတ် x86_64 သုံးတဲ့ Android စက်အတွက်ပါ။ |
+
+**ဘာကြောင့် MB ကွာတာလဲ။** Universal မှာ စက်အမျိုးအစား လေးမျိုးအတွက် လိုအပ်တဲ့ VPN ဖိုင်တွေ ပါပါတယ်။ Android က ကိုယ့်စက်နဲ့ ကိုက်ညီတဲ့ဖိုင်ကို ရွေးသုံးပါတယ်။ ARM နဲ့ Intel ဖိုင်တွေမှာ သက်ဆိုင်ရာ စက်အတွက်ပဲ ထည့်ထားလို့ ဒေါင်းလုဒ်ဒေတာ သက်သာပါတယ်။ ဗားရှင်း၊ မျက်နှာပြင်၊ Free Key နဲ့ Premium လုပ်ဆောင်ချက်တွေ အတူတူပါပဲ။
+
+**ထည့်သွင်းနည်း** · ဒေါင်းပြီးတဲ့ APK ကိုဖွင့်ပြီး **Install** ကိုနှိပ်ပါ။ မူလ App ရှိပြီးသားဆိုရင် **Update** ကိုနှိပ်ပါ။ ဖိုင်ငယ်နဲ့ စက်မကိုက်ရင် မူလ App ကို မဖြုတ်ဘဲ Universal ကို စမ်းပါ။ Android 8.0 နဲ့အထက်၊ APK ထည့်ခွင့်နဲ့ VPN ခွင့်ပြုချက် လိုပါတယ်။
+
+**Laptop / PC** · Windows နဲ့ Linux အတွက် [Desktop ဖိုင်များ](../README.md#desktop) ကို ရွေးပါ။ Chromebook မှာ Android App နဲ့ ပြင်ပ APK ထည့်ခွင့်ရှိမှ APK သုံးနိုင်ပါတယ်။ iPhone နဲ့ iPad မှာ APK ထည့်လို့ မရပါဘူး။
+
+<details>
+<summary>English · File sizes, compatibility and installation</summary>
+
+All three APKs are DailyFreeVPN v2.9.1 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+
+- **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
+- **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
+- **Intel / AMD · 26.0 MB** — x86 and x86_64 devices running Android.
+
+Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is incompatible, try Universal without removing the existing app. Requires Android 8.0 or later, permission to install the APK, and permission to use a VPN. For Windows or Linux, use [Desktop](../README.md#desktop).
+
+</details>
+
+[SHA-256 စစ်ဆေးရန်](SHA256SUMS) · [Telegram မှာ ထည့်နည်းကြည့်ရန်](https://t.me/dailyfreevpn_bot?start=android) · [VPN ဆိုင်](https://dailyfreevpn.com/)
+
+### GitHub ဖိုင်အမည်များ
+
+| ဖိုင်အမည် | APK |
+|---|---|
+| `DailyFreeVPN-Universal.apk` | Universal |
+| `DailyFreeVPN.apk` | ARM |
+| `DailyFreeVPN-Intel.apk` | Intel / AMD |
+
+GitHub ပေါ်က `DailyFreeVPN.apk` က ARM ဖိုင်ပါ။ Website က `DailyFreeVPN.apk` ကတော့ Universal ဖိုင်ပါ။ `.sha256` နဲ့ `SHA256SUMS` က ဖိုင်မှန်ကန်မှု စစ်ဆေးဖို့ပါ။ App ထည့်ဖို့ APK တစ်ဖိုင်ပဲ လိုပါတယ်။
+
+[App အသုံးပြုနည်းနှင့် UI ပုံများ](../README.md) · [Windows / Linux](../README.md#desktop)
