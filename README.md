@@ -1,8 +1,14 @@
 # DailyFreeVPN
 
-## Android 8.0+ · v2.9.1
+## Android 8.0+ · v2.9.2
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+လက်ရှိ App ကို မဖြုတ်ဘဲ v2.9.2 ကို တစ်ကြိမ် ထပ်တင်ပါ။ နောက်ဗားရှင်းထွက်ရင် App ဖွင့်ချိန်မှာ အသိပေးပါမယ်။ **အပ်ဒိတ်လုပ်ရန်** ကို နှိပ်ပြီး Android မှာ **Update** ကို အတည်ပြုပါ။ **နောက်မှ** ကို ရွေးပြီး ဆက်သုံးနိုင်ပါတယ်။
+
+Install v2.9.2 over your current app once. For future releases, tap **Update** in DailyFreeVPN to download the right APK for your device. If Android prompts you, allow installs from DailyFreeVPN and confirm **Update**. Choose **Later** to keep using the current version.
+
+请直接安装 v2.9.2，无需卸载旧版。以后打开应用时如有新版本，点按**立即更新**即可下载。请按 Android 提示允许 DailyFreeVPN 安装应用并确认更新，也可以选择**稍后**。
 
 **စက်အမျိုးအစား မသိရင် အပေါ်က Universal တစ်ဖိုင်ပဲ ဒေါင်းပါ။** ဖုန်းနဲ့ Tablet အတွက် CPU အမျိုးအစားကို ကိုယ်တိုင်ရွေးဖို့ မလိုပါဘူး။ GitHub မှာ ဒေါင်းမရရင် [Website ကနေ ဒီဖိုင်ကိုပဲ ဒေါင်းနိုင်ပါတယ်](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk)။
 
@@ -66,7 +72,7 @@ These screens use synthetic accounts in an isolated Android test build.
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.1 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.2 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
@@ -82,7 +88,7 @@ Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is
 
 <img src="Tablet.png" width="640" alt="Android Tablet စမ်းသပ်ချိတ်ဆက်ပုံ">
 
-## Android 2.9.1 · အသုံးပြုစည်းကမ်းများ
+## Android 2.9.2 · အသုံးပြုစည်းကမ်းများ
 
 **အကူအညီ → အသုံးပြုစည်းကမ်းများ** မှာ အခမဲ့နဲ့ အစမ်းသုံးခွင့်၊ Plan နဲ့ စက်ကန့်သတ်ချက်၊ ငွေပေးချေမှု၊ Plan ပြန်ယူနည်း၊ ငွေပြန်အမ်းမှု၊ အကောင့်လုံခြုံရေးနဲ့ အသုံးပြုရာမှာ လိုက်နာရမယ့်အချက်တွေကို အင်တာနက်မလိုဘဲ ဖတ်နိုင်ပါတယ်။ အခမဲ့ Key ယူတဲ့အခါ၊ Plan ဝယ်တဲ့အခါနဲ့ ပြေစာတင်တဲ့အခါမှာလည်း သက်ဆိုင်ရာ စည်းကမ်းတွေကို တိုက်ရိုက်ဖတ်နိုင်ပါတယ်။
 
@@ -196,7 +202,7 @@ Use the language menu in the upper right to switch between Burmese, English and 
 
 ## Android compatibility checks
 
-Android v2.8.0 was installed over 2.7.2, followed by v2.8.1, v2.9.0 and v2.9.1 on an Android 14 emulator. Two synthetic accounts exercised invitations, joining and removal in a separate test APK. Local Xray checks verified replacement credentials and rejection of earlier credentials. Monthly and yearly prices were checked against the live catalog. Checkout, approvals and numbered keys were tested with simulated payments and servers. Physical devices and mobile networks can differ.
+Android v2.8.0 was installed over 2.7.2, followed by v2.8.1, v2.9.0, v2.9.1 and v2.9.2 on an Android 14 emulator. Two synthetic accounts exercised invitations, joining and removal in a separate test APK. Local Xray checks verified replacement credentials and rejection of earlier credentials. Monthly and yearly prices were checked against the live catalog. Checkout, approvals and numbered keys were tested with simulated payments and servers. Physical devices and mobile networks can differ.
 
 Version 2.7.1 was tested on an Android 14 emulator. A test order and test free and trial keys were used to verify that key delivery and an app restart leave the VPN off. The previous automatic connection setting is ignored. Screenshots of private pages use test fixtures. Live Google sign-in was checked up to the account selection page. No real payment was made. Version 2.6.1 was installed on Android 14 and tested for native navigation from four links. On the Android 14 emulator, data reset and reinstall tests used a separate test package. The 2.6.0 release was tested on an Android 14 emulator. Free and trial VPN connections used the shop server. OTP input and checkout were tested with fixtures. The previous 2.5.0 signed APK was installed on Android 8.0 (x86 phone), Android 14 (x86_64 phone) and Android 16 (x86_64 tablet) emulators. Both Outline and VLESS connected, carried DNS and HTTP traffic in the background, and disconnected. The ARMv7 and ARM64 VPN cores also carried HTTPS traffic in separate emulation tests. Physical phones and vendor-specific VPN restrictions remain untested.
 
@@ -209,9 +215,9 @@ Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 ## Verify the download
 
 - Android package `com.dailyfreevpn.shop` (version code 16)
-- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `97ecc90bef3f5bbde1af9dd35f9cebcc37cfc11a039b102d0d262f884832a368`
-- ARM APK SHA-256 `14f419dcc55af69bb597efd1447e6f31c8063ce60767f60e8b525f9fc68a312a`
-- Intel APK SHA-256 `515c216bfd7f5c05f67291b69c861bb76817ffc24cf5bd6b333bfa3cea1fa1c9`
+- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `4053ebd32908e84d445c3836613d42a729457b795fb70b257187d9dc2499566d`
+- ARM APK SHA-256 `f205fe887124f4c161e3def7e4de440eb20321fff6a3b811359e888528eab6ee`
+- Intel APK SHA-256 `98a19dec7a663810f6e75f23eea913ee6855a7adf9312494b153b15ec270196e`
 - Signing certificate SHA-256 `759c7053d25bde438107f65bbe934666991df5ee033e02a69900f7f40a75842c`
 
 ## Third-party software
