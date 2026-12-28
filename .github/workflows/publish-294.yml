@@ -1,0 +1,54 @@
+name: Publish DailyFreeVPN Android 2.9.4
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-294.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'njangzaumun/DailyFreeVPN-Android' && github.event.before == '64703245d63744b54cc3656de478980cea4975ce'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify and update three Android downloads together
+        shell: bash
+        working-directory: downloads
+        run: |
+          set -euo pipefail
+          sha256sum --check SHA256SUMS
+          fetch_package() {
+            local source="$1" target="$2" checksum="$3"
+            test -f "$target" && test ! -L "$target"
+            curl --fail --silent --show-error --proto '=https' --max-time 125 --retry 2 --output "$RUNNER_TEMP/$target" "https://dailyfreevpn.com/downloads/android/19/$source"
+            echo "$checksum  $RUNNER_TEMP/$target" | sha256sum --check
+            mv "$RUNNER_TEMP/$target" "$target"
+            if [[ "$target" == *.apk ]]; then
+              sha256sum "$target" > "$target.sha256"
+              git add -- "$target.sha256"
+            fi
+            git add -- "$target"
+          }
+          fetch_package DailyFreeVPN.apk DailyFreeVPN-Universal.apk 8d13dd818212e17dff26b1e01726479e38bb80351ef183ebf9a9acd6fe4c75d0
+          fetch_package DailyFreeVPN-ARM.apk DailyFreeVPN.apk 00fa342c93ff0369ad8bf1e1ad63261d4ee379d3b8db78f4bb1dcc5d75b2c252
+          fetch_package DailyFreeVPN-Intel.apk DailyFreeVPN-Intel.apk 50f097293419e01c99766a7620c9f4c46ab335b4799145ae93690b8448e04d43
+          sha256sum DailyFreeVPN*.apk DailyFreeVPN-*.zip DailyFreeVPN-*.tar.gz | LC_ALL=C sort -k2 > SHA256SUMS
+          sha256sum --check SHA256SUMS
+          python3 - <<'PY'
+          from pathlib import Path
+          for f in [Path('../README.md'),Path('README.md')]:
+              s=f.read_text()
+              assert s.count('## Android 8.0+ · v2.9.3')==1
+              s=s.replace('v2.9.3','v2.9.4').replace('## Android 2.9.3 ·','## Android 2.9.4 ·')
+              s=s.replace('Version 2.9.3 was installed over 2.9.2', 'Version 2.9.4 was tested on an Android 14 emulator. The update adds a one-time VPN data notice and a deletion request through Profile or Help. [Account deletion instructions](https://dailyfreevpn.com/delete-account.html#en) · [Android connection guide](https://dailyfreevpn.com/android.html)\n\nVersion 2.9.3 was installed over 2.9.2')
+              s=s.replace('9b84c9c4f80dc5f40dd2d167fb6d95640f5bd12c3c51a8bcb665e67052b8c025','8d13dd818212e17dff26b1e01726479e38bb80351ef183ebf9a9acd6fe4c75d0')
+              s=s.replace('aa5b85354784bfaeeb487ecdcc61739d36f635e352e07c71fb27571a1b2f0888','00fa342c93ff0369ad8bf1e1ad63261d4ee379d3b8db78f4bb1dcc5d75b2c252')
+              s=s.replace('6ee9879832518147bc72cc7862f2bf7e6bfb0374746946ee35c158688e7d81bf','50f097293419e01c99766a7620c9f4c46ab335b4799145ae93690b8448e04d43')
+              f.write_text(s)
+          PY
+          git add -- SHA256SUMS README.md ../README.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Publish Android 2.9.4 with VPN data notice and account deletion requests"
+          git push origin HEAD:refs/heads/main
