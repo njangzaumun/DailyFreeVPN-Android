@@ -206,7 +206,7 @@ Use the language menu in the upper right to switch between Burmese, English and 
 
 ## Android compatibility checks
 
-Version 2.9.4 was tested on an Android 14 emulator. The update adds a one-time VPN data notice and a deletion request through Profile or Help. [Account deletion instructions](https://dailyfreevpn.com/delete-account.html#en) · [Android connection guide](https://dailyfreevpn.com/android.html)
+Version 2.9.4 was installed over 2.9.3 on an Android 14 emulator. The Play test build also connected to local Outline and VLESS test servers. Both passed background HTTP and DNS checks and stayed disconnected after a manual disconnect and restart. The update adds a one-time VPN data notice and a deletion request through Profile or Help. [Account deletion instructions](https://dailyfreevpn.com/delete-account.html#en) · [Android connection guide](https://dailyfreevpn.com/android.html)
 
 Version 2.9.3 was installed over 2.9.2 on an Android 14 emulator. Verified Android links opened the app. Outline and VLESS test connections carried traffic in the background. The VPN recovered after simulated Wi-Fi and mobile network changes and stayed off after a manual disconnect and restart. Google showed the DailyFreeVPN name and logo. Physical phones and Myanmar carrier networks were not tested in this run.
 
@@ -222,7 +222,7 @@ Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 
 ## Verify the download
 
-- Android package `com.dailyfreevpn.shop` (version code 18)
+- Android package `com.dailyfreevpn.shop` (version code 19)
 - Universal APK (GitHub and dailyfreevpn.com) SHA-256 `8d13dd818212e17dff26b1e01726479e38bb80351ef183ebf9a9acd6fe4c75d0`
 - ARM APK SHA-256 `00fa342c93ff0369ad8bf1e1ad63261d4ee379d3b8db78f4bb1dcc5d75b2c252`
 - Intel APK SHA-256 `50f097293419e01c99766a7620c9f4c46ab335b4799145ae93690b8448e04d43`
