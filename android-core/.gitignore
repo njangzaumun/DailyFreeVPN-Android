@@ -1,0 +1,9 @@
+/build/
+*.class
+*.keystore
+*.jks
+*.p12
+*.pem
+*.pass
+*.key
+.env*

@@ -8,6 +8,8 @@
 
 **Unsure which APK to choose?** Download Universal above. Install only one APK.
 
+[Android ချိတ်ဆက်မှုကုဒ်နှင့် စမ်းသပ်နည်း](android-core/) · [Connection code](android-core/) · [安卓连接代码](android-core/)
+
 ### မြန်မာ · English · 简体中文
 
 Android App ရဲ့ ပင်မစာမျက်နှာ ညာဘက်အပေါ်က ကမ္ဘာလုံးပုံကို နှိပ်ပြီး ဘာသာစကား ရွေးနိုင်ပါတယ်။ လက်ရှိ App ကို မဖြုတ်ဘဲ **Update** တင်ပါ။
@@ -198,7 +200,11 @@ Android v2.8.0 was installed over 2.7.2, followed by v2.8.1, v2.9.0 and v2.9.1 o
 
 Version 2.7.1 was tested on an Android 14 emulator. A test order and test free and trial keys were used to verify that key delivery and an app restart leave the VPN off. The previous automatic connection setting is ignored. Screenshots of private pages use test fixtures. Live Google sign-in was checked up to the account selection page. No real payment was made. Version 2.6.1 was installed on Android 14 and tested for native navigation from four links. On the Android 14 emulator, data reset and reinstall tests used a separate test package. The 2.6.0 release was tested on an Android 14 emulator. Free and trial VPN connections used the shop server. OTP input and checkout were tested with fixtures. The previous 2.5.0 signed APK was installed on Android 8.0 (x86 phone), Android 14 (x86_64 phone) and Android 16 (x86_64 tablet) emulators. Both Outline and VLESS connected, carried DNS and HTTP traffic in the background, and disconnected. The ARMv7 and ARM64 VPN cores also carried HTTPS traffic in separate emulation tests. Physical phones and vendor-specific VPN restrictions remain untested.
 
-This repository distributes ready-to-install Android, Windows and Linux packages. The native client source is maintained privately. Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
+## Android connection code
+
+[Android v2.9.1 source and tests](android-core/) cover tunnel setup, profile parsing and storage, network changes and key import. The application interface, checkout, server and desktop source are outside this snapshot.
+
+Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 
 ## Verify the download
 
