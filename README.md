@@ -1,6 +1,6 @@
 # DailyFreeVPN
 
-## Android 8.0+ · v2.9.3
+## Android 8.0+ · v2.9.4
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
 
@@ -72,7 +72,7 @@ These screens use synthetic accounts in an isolated Android test build.
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.3 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.4 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
@@ -88,7 +88,7 @@ Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is
 
 <img src="Tablet.png" width="640" alt="Android Tablet စမ်းသပ်ချိတ်ဆက်ပုံ">
 
-## Android 2.9.3 · အသုံးပြုစည်းကမ်းများ
+## Android 2.9.4 · အသုံးပြုစည်းကမ်းများ
 
 **အကူအညီ → အသုံးပြုစည်းကမ်းများ** မှာ အခမဲ့နဲ့ အစမ်းသုံးခွင့်၊ Plan နဲ့ စက်ကန့်သတ်ချက်၊ ငွေပေးချေမှု၊ Plan ပြန်ယူနည်း၊ ငွေပြန်အမ်းမှု၊ အကောင့်လုံခြုံရေးနဲ့ အသုံးပြုရာမှာ လိုက်နာရမယ့်အချက်တွေကို အင်တာနက်မလိုဘဲ ဖတ်နိုင်ပါတယ်။ အခမဲ့ Key ယူတဲ့အခါ၊ Plan ဝယ်တဲ့အခါနဲ့ ပြေစာတင်တဲ့အခါမှာလည်း သက်ဆိုင်ရာ စည်းကမ်းတွေကို တိုက်ရိုက်ဖတ်နိုင်ပါတယ်။
 
@@ -206,6 +206,8 @@ Use the language menu in the upper right to switch between Burmese, English and 
 
 ## Android compatibility checks
 
+Version 2.9.4 was tested on an Android 14 emulator. The update adds a one-time VPN data notice and a deletion request through Profile or Help. [Account deletion instructions](https://dailyfreevpn.com/delete-account.html#en) · [Android connection guide](https://dailyfreevpn.com/android.html)
+
 Version 2.9.3 was installed over 2.9.2 on an Android 14 emulator. Verified Android links opened the app. Outline and VLESS test connections carried traffic in the background. The VPN recovered after simulated Wi-Fi and mobile network changes and stayed off after a manual disconnect and restart. Google showed the DailyFreeVPN name and logo. Physical phones and Myanmar carrier networks were not tested in this run.
 
 Android v2.8.0 was installed over 2.7.2, followed by v2.8.1, v2.9.0, v2.9.1 and v2.9.2 on an Android 14 emulator. Two synthetic accounts exercised invitations, joining and removal in a separate test APK. Local Xray checks verified replacement credentials and rejection of earlier credentials. Monthly and yearly prices were checked against the live catalog. Checkout, approvals and numbered keys were tested with simulated payments and servers. Physical devices and mobile networks can differ.
@@ -221,9 +223,9 @@ Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 ## Verify the download
 
 - Android package `com.dailyfreevpn.shop` (version code 18)
-- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `9b84c9c4f80dc5f40dd2d167fb6d95640f5bd12c3c51a8bcb665e67052b8c025`
-- ARM APK SHA-256 `aa5b85354784bfaeeb487ecdcc61739d36f635e352e07c71fb27571a1b2f0888`
-- Intel APK SHA-256 `6ee9879832518147bc72cc7862f2bf7e6bfb0374746946ee35c158688e7d81bf`
+- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `8d13dd818212e17dff26b1e01726479e38bb80351ef183ebf9a9acd6fe4c75d0`
+- ARM APK SHA-256 `00fa342c93ff0369ad8bf1e1ad63261d4ee379d3b8db78f4bb1dcc5d75b2c252`
+- Intel APK SHA-256 `50f097293419e01c99766a7620c9f4c46ab335b4799145ae93690b8448e04d43`
 - Signing certificate SHA-256 `759c7053d25bde438107f65bbe934666991df5ee033e02a69900f7f40a75842c`
 
 ## Third-party software
