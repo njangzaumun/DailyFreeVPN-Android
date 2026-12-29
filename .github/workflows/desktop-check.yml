@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/desktop-check.yml
       - tests/desktop_check.py
+      - tests/browser_check.cjs
       - downloads/DailyFreeVPN-Windows-*.zip
       - downloads/DailyFreeVPN-macOS-*.tar.gz
 permissions:
@@ -15,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [windows-latest, macos-latest, macos-15-intel]
+        os: [windows-latest, windows-11-arm, macos-15, macos-26-intel]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 8
     steps:
@@ -26,3 +27,9 @@ jobs:
         with:
           python-version: '3.13'
       - run: python tests/desktop_check.py
+      - name: Check public web apps on native desktop browsers
+        if: ${{ github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/test/native-desktop' }}
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --no-save playwright@1.57.0
+          npx playwright install chromium
+          node tests/browser_check.cjs
