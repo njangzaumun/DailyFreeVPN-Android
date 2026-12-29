@@ -18,17 +18,17 @@ WIN = platform.system() == 'Windows'
 
 def check_api(port, token):
     def request(route, status, data=None, auth=False):
-        http = http.client.HTTPConnection('127.0.0.1', port, timeout=6)
+        conn = http.client.HTTPConnection('127.0.0.1', port, timeout=6)
         headers = {'Origin': 'http://127.0.0.1:' + str(port)}
         if auth:
             headers['X-DailyFreeVPN'] = token
         try:
-            http.request('GET' if data is None else 'POST', route, data, headers)
-            res = http.getresponse()
+            conn.request('GET' if data is None else 'POST', route, data, headers)
+            res = conn.getresponse()
             assert res.status == status, (route, res.status)
             return res.read()
         finally:
-            http.close()
+            conn.close()
     assert b'DailyFreeVPN' in request('/', 200)
     assert request('/logo.png', 200).startswith(b'\x89PNG')
     assert request('/Chinese.woff2', 200)[:4] == b'wOF2'
@@ -53,7 +53,8 @@ def run(name):
         else:
             with tarfile.open(archive) as z:
                 z.extractall(td, filter='data')
-        exe, = Path(td).rglob('DailyFreeVPN.exe' if WIN else 'DailyFreeVPN')
+        exe = Path(td) / 'DailyFreeVPN' / ('DailyFreeVPN.exe' if WIN else 'DailyFreeVPN')
+        assert exe.is_file()
         if WIN:
             assert ctypes.windll.shell32.IsUserAnAdmin(), 'Use an elevated test runner'
             assert (exe.parent/'wintun.dll').is_file()
