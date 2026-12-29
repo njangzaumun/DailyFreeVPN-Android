@@ -61,16 +61,19 @@ def run(name):
         app = subprocess.Popen([str(exe)], cwd=exe.parent, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         try:
             if WIN:
-                cmd = ('(Get-NetTCPConnection -State Listen -LocalAddress 127.0.0.1 '
-                       f'-OwningProcess {app.pid} -ErrorAction SilentlyContinue).LocalPort')
-                for _ in range(10):
+                # Query the packaged app's listening socket by PID. This avoids the
+                # WMI / CIM cold start on fresh ARM64 Windows runners.
+                for _ in range(20):
                     time.sleep(1)
                     assert app.poll() is None, 'Controller exited'
-                    port = subprocess.run(['powershell.exe','-NoProfile','-Command',cmd],
-                                          capture_output=True,text=True,timeout=15).stdout.strip()
-                    if port.isdigit():
+                    rows = subprocess.check_output(['netstat.exe','-ano','-p','TCP'],timeout=25)
+                    ports = [int(row[1].split(b':')[1]) for line in rows.splitlines()
+                             if len(row := line.split()) == 5 and row[-1] == str(app.pid).encode()
+                             and row[1].startswith(b'127.0.0.1:') and row[2] == b'0.0.0.0:0']
+                    if ports:
                         break
-                check_api(int(port), None)
+                assert len(ports) == 1, 'Expected one local controller'
+                check_api(ports[0], None)
             else:
                 line = next((s for s in app.stdout if s.startswith(b'http://127.0.0.1:')), b'')
                 addr = re.fullmatch(rb'http://127\.0\.0\.1:(\d+)/#([0-9a-f]{64})', line.strip())
