@@ -79,7 +79,7 @@ These screens use synthetic accounts in an isolated Android test build.
 
 **ထည့်သွင်းနည်း** · ဒေါင်းပြီးတဲ့ APK ကိုဖွင့်ပြီး **Install** ကိုနှိပ်ပါ။ မူလ App ရှိပြီးသားဆိုရင် **Update** ကိုနှိပ်ပါ။ ဖိုင်ငယ်နဲ့ စက်မကိုက်ရင် မူလ App ကို မဖြုတ်ဘဲ Universal ကို စမ်းပါ။ Android 8.0 နဲ့အထက်၊ APK ထည့်ခွင့်နဲ့ VPN ခွင့်ပြုချက် လိုပါတယ်။
 
-**Laptop / PC** · Windows နဲ့ Linux အတွက် [Desktop ဖိုင်များ](#desktop) ကို ရွေးပါ။ Chromebook မှာ Android App နဲ့ ပြင်ပ APK ထည့်ခွင့်ရှိမှ APK သုံးနိုင်ပါတယ်။ iPhone နဲ့ iPad မှာ APK ထည့်လို့ မရပါဘူး။
+**Laptop / PC** · Windows၊ Linux နဲ့ macOS (အစမ်း) အတွက် [Desktop ဖိုင်များ](#desktop) ကို ရွေးပါ။ Chromebook မှာ Android App နဲ့ ပြင်ပ APK ထည့်ခွင့်ရှိမှ APK သုံးနိုင်ပါတယ်။ iPhone နဲ့ iPad မှာ APK ထည့်လို့ မရပါဘူး။
 
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
@@ -176,6 +176,18 @@ VPN ချိတ်ပြီး ညာဘက်အပေါ်က **လိုင
 <img src="Desktop.png" width="640" alt="DailyFreeVPN Desktop control panel">
 
 Use the language menu in the upper right to switch between Burmese, English and Simplified Chinese. Desktop builds are unsigned beta releases. Verify the checksum and extract the whole archive before launching. Administrator permission is required for the VPN. Linux requires TUN, systemd-resolved, resolvectl and pkexec or a terminal with sudo. The app serves a private browser interface on a random local loopback port. A suspended or closed tab stops the app after about three minutes. The VPN worker resolves the server hostname before enabling IPv4 and IPv6 routes. More specific routes and local networks may bypass the tunnel. A TLS check at startup verifies connectivity. There is no kill switch. See the included README and notices. Windows and ARM hardware have not been tested.
+
+### macOS 1.0.2 preview · စမ်းသပ်ရန်သာ
+
+[Apple Silicon · ARM64](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-macOS-ARM64.tar.gz) · [Intel Mac · x64](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-macOS-x64.tar.gz) · [SHA-256](downloads/SHA256SUMS)
+
+Mac အစစ်နဲ့ မစမ်းရသေးပါ။ Apple ရဲ့ Developer ID လက်မှတ်နဲ့ အတည်ပြုထားခြင်း မရှိသေးပါ။ စက်က တားထားရင် လုံခြုံရေးဆက်တင်တွေကို မပိတ်ပါနဲ့။ ဖိုင်ဖြည်ပြီး Terminal မှာ ဖိုလ်ဒါကို ဖွင့်ပါ။ `./DailyFreeVPN` ကို ရိုက်ပါ။ **Connect** နှိပ်ပြီးနောက် စက်ရဲ့ ခွင့်ပြုချက်ကို Terminal မှာသာ ပေးပါ။ ပိတ်လိုရင် **Quit** ကို နှိပ်ပါ။
+
+These are experimental command-line builds for testing. Both architectures were cross-compiled and the archives checked. Mac startup, administrator prompts, routing and disconnect still require a real Mac. The files have no Apple Developer ID signature or notarization. If macOS blocks them, keep its protections enabled. For everyday use choose a supported client for your key.
+
+Verify the checksum, extract the file and run `./DailyFreeVPN` in Terminal as a normal user. The browser opens a private local control page. Approve the VPN worker in Terminal only. Keep the tab and Terminal open. This preview leaves system DNS unchanged. DNS requests and local traffic may travel outside the tunnel. There is no kill switch.
+
+仅供测试。已为 Apple 芯片和 Intel Mac 交叉编译，尚未在真实 Mac 上验证，未经 Apple Developer ID 签名或公证。请保留系统安全设置。此版本不会修改系统 DNS，部分流量可能不经过隧道。
 
 ## App ထဲမှာ Plan ဝယ်ရန်
 

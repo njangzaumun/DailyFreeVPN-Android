@@ -73,7 +73,7 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 
 **ထည့်သွင်းနည်း** · ဒေါင်းပြီးတဲ့ APK ကိုဖွင့်ပြီး **Install** ကိုနှိပ်ပါ။ မူလ App ရှိပြီးသားဆိုရင် **Update** ကိုနှိပ်ပါ။ ဖိုင်ငယ်နဲ့ စက်မကိုက်ရင် မူလ App ကို မဖြုတ်ဘဲ Universal ကို စမ်းပါ။ Android 8.0 နဲ့အထက်၊ APK ထည့်ခွင့်နဲ့ VPN ခွင့်ပြုချက် လိုပါတယ်။
 
-**Laptop / PC** · Windows နဲ့ Linux အတွက် [Desktop ဖိုင်များ](../README.md#desktop) ကို ရွေးပါ။ Chromebook မှာ Android App နဲ့ ပြင်ပ APK ထည့်ခွင့်ရှိမှ APK သုံးနိုင်ပါတယ်။ iPhone နဲ့ iPad မှာ APK ထည့်လို့ မရပါဘူး။
+**Laptop / PC** · Windows၊ Linux နဲ့ macOS (အစမ်း) အတွက် [Desktop ဖိုင်များ](../README.md#desktop) ကို ရွေးပါ။ Chromebook မှာ Android App နဲ့ ပြင်ပ APK ထည့်ခွင့်ရှိမှ APK သုံးနိုင်ပါတယ်။ iPhone နဲ့ iPad မှာ APK ထည့်လို့ မရပါဘူး။
 
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
@@ -100,4 +100,4 @@ Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is
 
 GitHub ပေါ်က `DailyFreeVPN.apk` က ARM ဖိုင်ပါ။ Website က `DailyFreeVPN.apk` ကတော့ Universal ဖိုင်ပါ။ `.sha256` နဲ့ `SHA256SUMS` က ဖိုင်မှန်ကန်မှု စစ်ဆေးဖို့ပါ။ App ထည့်ဖို့ APK တစ်ဖိုင်ပဲ လိုပါတယ်။
 
-[App အသုံးပြုနည်းနှင့် UI ပုံများ](../README.md) · [Windows / Linux](../README.md#desktop)
+[App အသုံးပြုနည်းနှင့် UI ပုံများ](../README.md) · [Windows / Linux / macOS preview](../README.md#desktop)
