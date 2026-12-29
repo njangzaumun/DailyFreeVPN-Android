@@ -58,6 +58,13 @@ def run(name):
         if WIN:
             assert ctypes.windll.shell32.IsUserAnAdmin(), 'Use an elevated test runner'
             assert (exe.parent/'wintun.dll').is_file()
+            # A deliberately unresolvable fixture exercises Wintun loading
+            # and bootstrap failure before any adapter or route can be added.
+            fixture = b'ss://aes-128-gcm:fixture@' + b'x'*70 + b'.invalid:443\n'
+            worker = subprocess.run([str(exe),'--tunnel'],cwd=exe.parent,input=fixture,
+                                    capture_output=True,timeout=30,check=True)
+            assert worker.stdout.strip()==b'error', 'Expected DNS failure after driver library check'
+            print('Wintun library loaded and invalid endpoint rejected')
         app = subprocess.Popen([str(exe)], cwd=exe.parent, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         try:
             if WIN:

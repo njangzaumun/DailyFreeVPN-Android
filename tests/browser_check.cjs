@@ -40,5 +40,30 @@ const pages = [
       await page.close();
       console.log(name,'manifest and three desktop sizes passed on',process.platform,process.arch);
     }
+    await receipts(browser);
   } finally {await browser.close();}
 })().catch(e=>{console.error(e.message);process.exitCode=1;});
+
+async function receipts(browser){
+  const root='https://pos.dailyfreevpn.com';
+  const page=await browser.newPage({viewport:{width:1024,height:768}});
+  await page.route("**/*",route=>{
+    const req=route.request();
+    return req.method()==='GET' && new URL(req.url()).origin===root ? route.continue() : route.abort();
+  });
+  try {
+    for (const width of [58,80,112]){
+      const response=await page.goto(root+'/system-print?mode=test&width='+width,{waitUntil:'domcontentloaded'});
+      assert.equal(response.status(),200);
+      await page.locator('.ticket').waitFor({timeout:18000});
+      await page.emulateMedia({media:'print'});
+      await page.evaluate(()=>document.fonts.ready);
+      const dims=await page.locator('.ticket').evaluate(t=>({width:t.getBoundingClientRect().width,overflow:t.scrollWidth-t.clientWidth,test:t.innerText.includes('စမ်းသပ်ရန်')}));
+      assert.ok(dims.test && dims.overflow<=1 && Math.abs(dims.width-width*96/25.4)<1,JSON.stringify(dims));
+      assert.equal(await page.locator('.no-print').isVisible(),false);
+      const pdf=await page.pdf({width:width+'mm',height:'150mm',printBackground:true});
+      assert.ok(pdf.subarray(0,5).toString()==='%PDF-' && pdf.length>4000);
+      console.log('POS print preview and PDF passed',width,'mm',pdf.length,'bytes');
+    }
+  } finally {await page.close();}
+}

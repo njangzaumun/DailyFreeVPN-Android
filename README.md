@@ -175,19 +175,19 @@ VPN ချိတ်ပြီး ညာဘက်အပေါ်က **လိုင
 
 <img src="Desktop.png" width="640" alt="DailyFreeVPN Desktop control panel">
 
-Use the language menu in the upper right to switch between Burmese, English and Simplified Chinese. Desktop builds are unsigned beta releases. Verify the checksum and extract the whole archive before launching. Administrator permission is required for the VPN. Linux requires TUN, systemd-resolved, resolvectl and pkexec or a terminal with sudo. The app serves a private browser interface on a random local loopback port. A suspended or closed tab stops the app after about three minutes. The VPN worker resolves the server hostname before enabling IPv4 and IPv6 routes. More specific routes and local networks may bypass the tunnel. A TLS check at startup verifies connectivity. There is no kill switch. See the included README and notices. Windows and ARM hardware have not been tested.
+Use the language menu in the upper right to switch between Burmese, English and Simplified Chinese. Desktop builds are unsigned beta releases. Verify the checksum and extract the whole archive before launching. Administrator permission is required for the VPN. Linux requires TUN, systemd-resolved, resolvectl and pkexec or a terminal with sudo. The app serves a private browser interface on a random local loopback port. A suspended or closed tab stops the app after about three minutes. The VPN worker resolves the server hostname before enabling IPv4 and IPv6 routes. More specific routes and local networks may bypass the tunnel. A TLS check at startup verifies connectivity. There is no kill switch. See the included README and notices. The Windows x64 and x86 packages opened on a Windows Server 2025 runner. The ARM64 package opened on Windows 11 ARM. [Desktop checks](https://github.com/njangzaumun/DailyFreeVPN-Android/actions/workflows/desktop-check.yml) cover package integrity and the local control page. UAC prompts and routing through a live Windows tunnel still need testing.
 
 ### macOS 1.0.2 preview · စမ်းသပ်ရန်သာ
 
 [Apple Silicon · ARM64](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-macOS-ARM64.tar.gz) · [Intel Mac · x64](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-macOS-x64.tar.gz) · [SHA-256](downloads/SHA256SUMS)
 
-Mac အစစ်နဲ့ မစမ်းရသေးပါ။ Apple ရဲ့ Developer ID လက်မှတ်နဲ့ အတည်ပြုထားခြင်း မရှိသေးပါ။ စက်က တားထားရင် လုံခြုံရေးဆက်တင်တွေကို မပိတ်ပါနဲ့။ ဖိုင်ဖြည်ပြီး Terminal မှာ ဖိုလ်ဒါကို ဖွင့်ပါ။ `./DailyFreeVPN` ကို ရိုက်ပါ။ **Connect** နှိပ်ပြီးနောက် စက်ရဲ့ ခွင့်ပြုချက်ကို Terminal မှာသာ ပေးပါ။ ပိတ်လိုရင် **Quit** ကို နှိပ်ပါ။
+GitHub ရဲ့ Intel နဲ့ Apple Silicon macOS စမ်းသပ်စက်တွေမှာ အက်ပ်ဖွင့်တာ၊ ထိန်းချုပ်စာမျက်နှာနဲ့ Quit ကို စမ်းပြီးပါပြီ။ Mac ကနေ VPN လိုင်းတကယ်ချိတ်တာတော့ မစမ်းရသေးပါ။ Apple ရဲ့ Developer ID လက်မှတ်နဲ့ အတည်ပြုထားခြင်း မရှိသေးပါ။ စက်က တားထားရင် လုံခြုံရေးဆက်တင်တွေကို မပိတ်ပါနဲ့။ ဖိုင်ဖြည်ပြီး Terminal မှာ ဖိုလ်ဒါကို ဖွင့်ပါ။ `./DailyFreeVPN` ကို ရိုက်ပါ။ **Connect** နှိပ်ပြီးနောက် စက်ရဲ့ ခွင့်ပြုချက်ကို Terminal မှာသာ ပေးပါ။ ပိတ်လိုရင် **Quit** ကို နှိပ်ပါ။
 
-These are experimental command-line builds for testing. Both architectures were cross-compiled and the archives checked. Mac startup, administrator prompts, routing and disconnect still require a real Mac. The files have no Apple Developer ID signature or notarization. If macOS blocks them, keep its protections enabled. For everyday use choose a supported client for your key.
+These are experimental command-line builds for testing. The Intel and Apple Silicon packages passed startup, local controller, invalid input and quit checks on GitHub-hosted macOS runners. Administrator approval, live tunnel traffic, routing and teardown remain unverified on Mac. The files have no Apple Developer ID signature or notarization. If macOS blocks them, keep its protections enabled. For everyday use choose a supported client for your key.
 
 Verify the checksum, extract the file and run `./DailyFreeVPN` in Terminal as a normal user. The browser opens a private local control page. Approve the VPN worker in Terminal only. Keep the tab and Terminal open. This preview leaves system DNS unchanged. DNS requests and local traffic may travel outside the tunnel. There is no kill switch.
 
-仅供测试。已为 Apple 芯片和 Intel Mac 交叉编译，尚未在真实 Mac 上验证，未经 Apple Developer ID 签名或公证。请保留系统安全设置。此版本不会修改系统 DNS，部分流量可能不经过隧道。
+仅供测试。已在 GitHub 托管的 Apple 芯片和 Intel Mac 上验证启动、本地控制界面与退出。尚未在 Mac 上测试实际 VPN 隧道，未经 Apple Developer ID 签名或公证。请保留系统安全设置。此版本不会修改系统 DNS，部分流量可能不经过隧道。
 
 ## App ထဲမှာ Plan ဝယ်ရန်
 
