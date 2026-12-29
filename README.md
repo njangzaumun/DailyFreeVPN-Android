@@ -1,8 +1,14 @@
 # DailyFreeVPN
 
-## Android 8.0+ · v2.9.5
+## Android 8.0+ · v2.9.7
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+**v2.9.7** · App စာရင်းတွင် DF VPN အမည်ဖြင့် ဖော်ပြထားပြီး မူလ DF အမှတ်ကို အဖြူဘောင်မပါဘဲ ပိုထင်ရှားအောင် ပြင်ထားပါသည်။ ပုံသဏ္ဌာန်ကို ဖုန်း၏ Launcher က သတ်မှတ်ပါသည်။
+
+The launcher label is DF VPN for narrow grids. The new DF icon fills the tile. Your launcher sets the shape. Themed icons are supported on compatible devices.
+
+桌面名称使用 DF VPN，适合较窄的网格。新版 DF 图标去掉了白边，外形由手机桌面决定。兼容的设备可使用主题图标。
 
 **v2.9.5** · ပင်မစာမျက်နှာတွင် ကြော်ငြာမရှိပါ။ အခမဲ့ Key ရယူရန်ကို ဖွင့်မှသာ စပွန်ဆာကြော်ငြာ ပေါ်နိုင်ပြီး × ကိုနှိပ်၍ ပိတ်နိုင်ပါသည်။ ဝယ်ယူမှုချိတ်ထားသော အကောင့်နှင့် မျှဝေ Plan အဖွဲ့ဝင်များကို မပြပါ။
 
@@ -78,7 +84,7 @@ These screens use synthetic accounts in an isolated Android test build.
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.5 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.7 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
@@ -94,7 +100,7 @@ Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is
 
 <img src="Tablet.png" width="640" alt="Android Tablet စမ်းသပ်ချိတ်ဆက်ပုံ">
 
-## Android 2.9.5 · အသုံးပြုစည်းကမ်းများ
+## Android 2.9.7 · အသုံးပြုစည်းကမ်းများ
 
 **အကူအညီ → အသုံးပြုစည်းကမ်းများ** မှာ အခမဲ့နဲ့ အစမ်းသုံးခွင့်၊ Plan နဲ့ စက်ကန့်သတ်ချက်၊ ငွေပေးချေမှု၊ Plan ပြန်ယူနည်း၊ ငွေပြန်အမ်းမှု၊ အကောင့်လုံခြုံရေးနဲ့ အသုံးပြုရာမှာ လိုက်နာရမယ့်အချက်တွေကို အင်တာနက်မလိုဘဲ ဖတ်နိုင်ပါတယ်။ အခမဲ့ Key ယူတဲ့အခါ၊ Plan ဝယ်တဲ့အခါနဲ့ ပြေစာတင်တဲ့အခါမှာလည်း သက်ဆိုင်ရာ စည်းကမ်းတွေကို တိုက်ရိုက်ဖတ်နိုင်ပါတယ်။
 
@@ -228,10 +234,10 @@ Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 
 ## Verify the download
 
-- Android package `com.dailyfreevpn.shop` (version code 21)
-- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `23ab56fc43233556a006b51a0d30735ea51a5b5b1bc6cc1f6c6a932333f33e11`
-- ARM APK SHA-256 `c92464ec701cd6eb3121d484fb46f6fb3805e90b8e7b07c5c69a5c5e64887d3b`
-- Intel APK SHA-256 `fb12130c417fbca1b9d0f3f9de2997741ba43f579a0220425908d671a67d7d80`
+- Android package `com.dailyfreevpn.shop` (version code 23)
+- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `2bf5c277bb32eb4f2856542b506b220a20a80e730c2b62448258e5733de4aeeb`
+- ARM APK SHA-256 `63c70d38f9e726bf31952d0acb311630335d59b64b6880bb162da389b6422b25`
+- Intel APK SHA-256 `fee9647ef9f12a292f40981f3f60d6a9c1a6141ee339b22e45932f196a399dad`
 - Signing certificate SHA-256 `759c7053d25bde438107f65bbe934666991df5ee033e02a69900f7f40a75842c`
 
 ## Third-party software

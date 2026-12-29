@@ -1,8 +1,14 @@
 # DailyFreeVPN · Downloads
 
-## Android 8.0+ · v2.9.5
+## Android 8.0+ · v2.9.7
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+**v2.9.7** · App စာရင်းတွင် DF VPN အမည်ဖြင့် ဖော်ပြထားပြီး မူလ DF အမှတ်ကို အဖြူဘောင်မပါဘဲ ပိုထင်ရှားအောင် ပြင်ထားပါသည်။ ပုံသဏ္ဌာန်ကို ဖုန်း၏ Launcher က သတ်မှတ်ပါသည်။
+
+The launcher label is DF VPN for narrow grids. The new DF icon fills the tile. Your launcher sets the shape. Themed icons are supported on compatible devices.
+
+桌面名称使用 DF VPN，适合较窄的网格。新版 DF 图标去掉了白边，外形由手机桌面决定。兼容的设备可使用主题图标。
 
 **v2.9.5** · ပင်မစာမျက်နှာတွင် ကြော်ငြာမရှိပါ။ အခမဲ့ Key ရယူရန်ကို ဖွင့်မှသာ စပွန်ဆာကြော်ငြာ ပေါ်နိုင်ပြီး × ကိုနှိပ်၍ ပိတ်နိုင်ပါသည်။ ဝယ်ယူမှုချိတ်ထားသော အကောင့်နှင့် မျှဝေ Plan အဖွဲ့ဝင်များကို မပြပါ။
 
@@ -72,7 +78,7 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.5 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.7 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
