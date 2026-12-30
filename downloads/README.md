@@ -1,8 +1,14 @@
 # DailyFreeVPN · Downloads
 
-## Android 8.0+ · v2.9.7
+## Android 8.0+ · v2.9.8
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+**v2.9.8** · ပင်မစာမျက်နှာထိပ်က **ဆက်တင်များ** ကို နှိပ်ပါ။ ဘာသာစကားရွေးဖို့၊ VPN လိုင်းစစ်ဖို့၊ အသိပေးချက်နဲ့ Android VPN ဆက်တင်တွေ ပြင်ဖို့၊ ဗားရှင်းအသစ် စစ်ဖို့ တစ်နေရာတည်းမှာ ရပါပြီ။
+
+Tap the sliders at the top of the home screen to open **Settings**. Change the language, run diagnostics, open Android VPN or notification settings, or tap **Check for updates**. [See Settings](../Settings-2.9.8.png)
+
+点按首页顶部的设置图标，即可更改语言、诊断连接、打开 Android VPN 和通知设置，或检查更新。
 
 **v2.9.7** · App စာရင်းတွင် DF VPN အမည်ဖြင့် ဖော်ပြထားပြီး မူလ DF အမှတ်ကို အဖြူဘောင်မပါဘဲ ပိုထင်ရှားအောင် ပြင်ထားပါသည်။ ပုံသဏ္ဌာန်ကို ဖုန်း၏ Launcher က သတ်မှတ်ပါသည်။
 
@@ -28,9 +34,9 @@ For Google sign-in, select your original Gmail address. If you run a version old
 
 ### မြန်မာ · English · 简体中文
 
-Android App ရဲ့ ပင်မစာမျက်နှာ ညာဘက်အပေါ်က ကမ္ဘာလုံးပုံကို နှိပ်ပြီး ဘာသာစကား ရွေးနိုင်ပါတယ်။ လက်ရှိ App ကို မဖြုတ်ဘဲ **Update** တင်ပါ။
+Android App ရဲ့ ပင်မစာမျက်နှာ အပေါ်က **ဆက်တင်များ → ဘာသာစကား** ကို နှိပ်ပြီး ဘာသာစကား ရွေးနိုင်ပါတယ်။ လက်ရှိ App ကို မဖြုတ်ဘဲ **Update** တင်ပါ။
 
-**简体中文**　Android 8.0 及以上版本请下载上方的通用版 APK。已安装应用的用户可直接更新。点按首页右上角的地球图标，选择 **简体中文**。在 Windows 或 Linux 上，请在应用右上角的列表中选择语言。
+**简体中文**　Android 8.0 及以上版本请下载上方的通用版 APK。已安装应用的用户可直接更新。打开首页顶部的 **设置 → 语言**，选择 **简体中文**。在 Windows 或 Linux 上，请在应用右上角的列表中选择语言。
 
 - 点按“免费密钥”，验证邮箱后可领取每日 1 GB 流量或试用一次 24 小时不限流量服务。
 - 点按“购买套餐”，核对收款人和金额，转账后提交付款凭证。管理员确认到账后，应用会自动添加密钥。点按“连接”启动 VPN，点按“断开连接”停止使用。
@@ -78,7 +84,7 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.7 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.8 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.

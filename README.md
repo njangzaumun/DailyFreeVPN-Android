@@ -1,8 +1,14 @@
 # DailyFreeVPN
 
-## Android 8.0+ · v2.9.7
+## Android 8.0+ · v2.9.8
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+**v2.9.8** · ပင်မစာမျက်နှာထိပ်က **ဆက်တင်များ** ကို နှိပ်ပါ။ ဘာသာစကားရွေးဖို့၊ VPN လိုင်းစစ်ဖို့၊ အသိပေးချက်နဲ့ Android VPN ဆက်တင်တွေ ပြင်ဖို့၊ ဗားရှင်းအသစ် စစ်ဖို့ တစ်နေရာတည်းမှာ ရပါပြီ။
+
+Tap the sliders at the top of the home screen to open **Settings**. Change the language, run diagnostics, open Android VPN or notification settings, or tap **Check for updates**. [See Settings](Settings-2.9.8.png)
+
+点按首页顶部的设置图标，即可更改语言、诊断连接、打开 Android VPN 和通知设置，或检查更新。
 
 **v2.9.7** · App စာရင်းတွင် DF VPN အမည်ဖြင့် ဖော်ပြထားပြီး မူလ DF အမှတ်ကို အဖြူဘောင်မပါဘဲ ပိုထင်ရှားအောင် ပြင်ထားပါသည်။ ပုံသဏ္ဌာန်ကို ဖုန်း၏ Launcher က သတ်မှတ်ပါသည်။
 
@@ -30,9 +36,9 @@ For Google sign-in, select your original Gmail address. If you run a version old
 
 ### မြန်မာ · English · 简体中文
 
-Android App ရဲ့ ပင်မစာမျက်နှာ ညာဘက်အပေါ်က ကမ္ဘာလုံးပုံကို နှိပ်ပြီး ဘာသာစကား ရွေးနိုင်ပါတယ်။ လက်ရှိ App ကို မဖြုတ်ဘဲ **Update** တင်ပါ။
+Android App ရဲ့ ပင်မစာမျက်နှာ အပေါ်က **ဆက်တင်များ → ဘာသာစကား** ကို နှိပ်ပြီး ဘာသာစကား ရွေးနိုင်ပါတယ်။ လက်ရှိ App ကို မဖြုတ်ဘဲ **Update** တင်ပါ။
 
-**简体中文**　Android 8.0 及以上版本请下载上方的通用版 APK。已安装应用的用户可直接更新。点按首页右上角的地球图标，选择 **简体中文**。在 Windows 或 Linux 上，请在应用右上角的列表中选择语言。
+**简体中文**　Android 8.0 及以上版本请下载上方的通用版 APK。已安装应用的用户可直接更新。打开首页顶部的 **设置 → 语言**，选择 **简体中文**。在 Windows 或 Linux 上，请在应用右上角的列表中选择语言。
 
 - 点按“免费密钥”，验证邮箱后可领取每日 1 GB 流量或试用一次 24 小时不限流量服务。
 - 点按“购买套餐”，核对收款人和金额，转账后提交付款凭证。管理员确认到账后，应用会自动添加密钥。点按“连接”启动 VPN，点按“断开连接”停止使用。
@@ -84,7 +90,7 @@ These screens use synthetic accounts in an isolated Android test build.
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.7 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.8 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
@@ -100,7 +106,7 @@ Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is
 
 <img src="Tablet.png" width="640" alt="Android Tablet စမ်းသပ်ချိတ်ဆက်ပုံ">
 
-## Android 2.9.7 · အသုံးပြုစည်းကမ်းများ
+## Android 2.9.8 · အသုံးပြုစည်းကမ်းများ
 
 **အကူအညီ → အသုံးပြုစည်းကမ်းများ** မှာ အခမဲ့နဲ့ အစမ်းသုံးခွင့်၊ Plan နဲ့ စက်ကန့်သတ်ချက်၊ ငွေပေးချေမှု၊ Plan ပြန်ယူနည်း၊ ငွေပြန်အမ်းမှု၊ အကောင့်လုံခြုံရေးနဲ့ အသုံးပြုရာမှာ လိုက်နာရမယ့်အချက်တွေကို အင်တာနက်မလိုဘဲ ဖတ်နိုင်ပါတယ်။ အခမဲ့ Key ယူတဲ့အခါ၊ Plan ဝယ်တဲ့အခါနဲ့ ပြေစာတင်တဲ့အခါမှာလည်း သက်ဆိုင်ရာ စည်းကမ်းတွေကို တိုက်ရိုက်ဖတ်နိုင်ပါတယ်။
 
@@ -110,9 +116,9 @@ Open **Help → Usage rules** to read all seven topics offline in English, Burme
 
 ## ဘာသာစကား ရွေးချယ်ရန် · Language
 
-ပင်မစာမျက်နှာ ညာဘက်အပေါ်ရှိ ကမ္ဘာလုံးပုံကို နှိပ်ပြီး **မြန်မာ**၊ **English** သို့မဟုတ် **简体中文** ကို ရွေးချယ်ပါ။ အကောင့်ဝင်ရန် မလိုပါ။ ဘာသာစကား ပြောင်းလဲခြင်းကြောင့် VPN ချိတ်ဆက်မှုနှင့် Plan အချက်အလက်များ မပြောင်းလဲပါ။
+ပင်မစာမျက်နှာ အပေါ်ရှိ **ဆက်တင်များ → ဘာသာစကား** ကို နှိပ်ပြီး **မြန်မာ**၊ **English** သို့မဟုတ် **简体中文** ကို ရွေးချယ်ပါ။ အကောင့်ဝင်ရန် မလိုပါ။ ဘာသာစကား ပြောင်းလဲခြင်းကြောင့် VPN ချိတ်ဆက်မှုနှင့် Plan အချက်အလက်များ မပြောင်းလဲပါ။
 
-Tap the globe at the top of the home screen and select **မြန်မာ**, **English** or **简体中文**. Your selection is saved on this device. The app adds your key automatically. Tap **Connect** to start the VPN and **Disconnect** to stop it. Reopening the app leaves a disconnected VPN off.
+Open **Settings → Language** at the top of the home screen and select **မြန်မာ**, **English** or **简体中文**. Your selection is saved on this device. The app adds your key automatically. Tap **Connect** to start the VPN and **Disconnect** to stop it. Reopening the app leaves a disconnected VPN off.
 
 <img src="Language.png" width="245" alt="မြန်မာ / English / 简体中文"> <img src="Chinese.png" width="245" alt="简体中文主屏幕"> <img src="ChinesePlans.png" width="245" alt="购买套餐">
 
@@ -247,9 +253,9 @@ Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 ## Verify the download
 
 - Android package `com.dailyfreevpn.shop` (version code 23)
-- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `2bf5c277bb32eb4f2856542b506b220a20a80e730c2b62448258e5733de4aeeb`
-- ARM APK SHA-256 `63c70d38f9e726bf31952d0acb311630335d59b64b6880bb162da389b6422b25`
-- Intel APK SHA-256 `fee9647ef9f12a292f40981f3f60d6a9c1a6141ee339b22e45932f196a399dad`
+- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `c58e7d7bb505bbce5f98a6f483d1d148b1951fdbd03f3625d5fb17fc392d650d`
+- ARM APK SHA-256 `a8f9470dcea288b84a73b4176f557e77b064b0aecef301b9526f5d836efd2ff6`
+- Intel APK SHA-256 `13102031cfff7485005cd971ed4556d2c4aaf0cb336f38c26391a2bfe1cc6639`
 - Signing certificate SHA-256 `759c7053d25bde438107f65bbe934666991df5ee033e02a69900f7f40a75842c`
 
 ## Third-party software
