@@ -8,11 +8,21 @@
 
 Laptop မှာ [Key ရယူနည်း](https://dailyfreevpn.com/devices-my.html#key) နဲ့ [VPN ချိတ်နည်း](https://dailyfreevpn.com/devices-my.html#connect) အတိုင်း လုပ်ပါ။ Windows နဲ့ Linux က Beta ဖြစ်ပြီး macOS က စမ်းသပ်ဆဲ ဖြစ်ပါတယ်။
 
-## Android 8.0+ · v2.9.13
+## Android 8.0+ · v2.9.14
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.3 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
 
-**v2.9.13 · မျက်နှာပြင်အရွယ်အစားအလိုက် ပြသမှု**
+**v2.9.14 · VPN မချိတ်မီ အကောင့်ဝင်ပါ**
+
+**ချိတ်ဆက်ရန် → အကောင့်ဖွင့်ရန်** သို့မဟုတ် **အကောင့်ရှိပြီးသားဆို ဝင်ရန်** ကိုနှိပ်ပြီး အီးမေးလ်ကုဒ် သို့မဟုတ် Google နဲ့ အတည်ပြုပါ။ ကိုယ်တိုင်ထည့်ထားတဲ့ Key နဲ့ သုံးရင်လည်း အကောင့်လိုပါတယ်။ အကောင့်ထွက်ပြီးရင် ဒီစက်မှာ နောက်အကောင့်နဲ့ ပြောင်းဝင်နိုင်ပါတယ်။
+
+App နဲ့ ဘရောက်ဇာကို တစ်ခုစီ သတ်မှတ်ပါတယ်။ အသစ်မှာ အတည်ပြုဝင်ရင် အဟောင်းက ထွက်ပါမယ်။ Plus မှာ ကျန် ၂ ယောက်၊ Family မှာ ကျန် ၄ ယောက်အတွက် ကိုယ်ပိုင်အကောင့်နဲ့ **My Plans → Join with invite code** ကို သုံးပါ။
+
+**Sign in to connect.** Use **Create account** or **I already have an account**. Only one app or browser can be signed in at a time. Signing in elsewhere ends the previous login. All Android connections check the session, including VPN links and imported keys.
+
+**请登录后连接。** 每个账号同时只能登录一个应用或浏览器。退出后可以切换账号。其他成员需要使用自己的账号和套餐邀请码。
+
+**မျက်နှာပြင်အရွယ်အစားအလိုက် ပြသမှု**
 
 ဖုန်းအရွယ်အစားနဲ့ စာလုံးအကြီးအသေးအလိုက် ချိတ်ဆက်ခလုတ်နဲ့ နေရာလွတ်ကို အလိုအလျောက်ညှိပေးပါတယ်။ အလျားလိုက်သုံးရင် နေရာလုံလောက်ပါက ခလုတ်တွေကို နှစ်ကော်လံနဲ့ ပြပေးပါတယ်။ စာလုံးအရမ်းကြီးထားရင် အောက်ကို ဆွဲကြည့်နိုင်ပါတယ်။
 
@@ -76,7 +86,7 @@ Android App ရဲ့ ပင်မစာမျက်နှာ အပေါ်က
 
 ### စက်ပြောင်းသုံးရန်
 
-[Website](https://dailyfreevpn.com/#/mine)၊ [Telegram Bot](https://t.me/dailyfreevpn_bot) နဲ့ Android App မှာ **တူညီတဲ့ Email** ကို သုံးပါ။ စက်တစ်လုံးစီနဲ့ Browser တစ်ခုစီမှာ ကိုယ်တိုင် အတည်ပြုဝင်ပါ။ တစ်နေရာမှာ ဝယ်ပြီးသားဆိုရင် **My Plans** မှာ ပြန်ဖွင့်ပါ။ ထပ်ဝယ်စရာ မလိုပါ။
+[Website](https://dailyfreevpn.com/#/mine)၊ [Telegram Bot](https://t.me/dailyfreevpn_bot) နဲ့ Android App မှာ **တူညီတဲ့ Email** ကို သုံးပါ။ အကောင့်တစ်ခုမှာ App ဒါမှမဟုတ် Browser တစ်ခုတည်း ဝင်နိုင်ပါတယ်။ တစ်နေရာမှာ ဝယ်ပြီးသားဆိုရင် **My Plans** မှာ ပြန်ဖွင့်ပါ။ ထပ်ဝယ်စရာ မလိုပါ။
 
 | Plan | စက်အရေအတွက် | ၁ လ | ၃ လ | ၆ လ | ၁ နှစ် |
 |---|---:|---:|---:|---:|---:|
@@ -116,7 +126,7 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.13 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.14 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.3 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.9 MB** — ARMv7 and ARM64 Android phones and tablets.

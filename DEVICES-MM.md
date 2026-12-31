@@ -2,7 +2,7 @@
 
 [ဖတ်ရန်](https://dailyfreevpn.com/devices-my.html) · [PDF ဒေါင်းရန်](https://dailyfreevpn.com/DailyFreeVPN-Guide-MM.pdf)
 
-Android 2.9.13 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
+Android 2.9.14 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
 
 ## 01 · စက်အလိုက် ဖိုင်ရွေးနည်း
 
@@ -12,7 +12,7 @@ Android 2.9.13 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
 
 ### ဘယ်စက်အတွက် ဘယ်ဖိုင်လဲ
 
-- **Android Tablet၊ ဖုန်း** · Android 8 နဲ့အထက်ဆို [Universal APK](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=29) ယူပါ။ [ထည့်သွင်းနည်း](https://dailyfreevpn.com/devices-my.html#android)
+- **Android Tablet၊ ဖုန်း** · Android 8 နဲ့အထက်ဆို [Universal APK](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=30) ယူပါ။ [ထည့်သွင်းနည်း](https://dailyfreevpn.com/devices-my.html#android)
 
 - **Windows Laptop၊ Surface၊ PC** · စက်အများစုမှာ [Windows x64 ZIP](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Windows-x64.zip) သုံးပါတယ်။ ARM နဲ့ 32-bit စက်တွေအတွက် [ဒီမှာ စစ်ပါ](https://dailyfreevpn.com/devices-my.html#windows)။
 
@@ -38,7 +38,7 @@ Android 2.9.13 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
 
 ### ဖိုင်ယူပြီး ထည့်ပါ
 
-1. ဒီစက်ရဲ့ Browser ကနေ [Universal APK · 49.3 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=29) ကိုနှိပ်ပါ။ စက်အမျိုးအစား သေချာသိရင် [ARM · 23.9 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN-ARM.apk) သို့မဟုတ် [Intel / AMD · 26.1 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN-Intel.apk) နဲ့လည်း ရပါတယ်။ တစ်ဖိုင်ပဲ လိုပါတယ်။
+1. ဒီစက်ရဲ့ Browser ကနေ [Universal APK · 49.3 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=30) ကိုနှိပ်ပါ။ စက်အမျိုးအစား သေချာသိရင် [ARM · 23.9 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN-ARM.apk) သို့မဟုတ် [Intel / AMD · 26.1 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN-Intel.apk) နဲ့လည်း ရပါတယ်။ တစ်ဖိုင်ပဲ လိုပါတယ်။
 
 2. ဒေါင်းပြီးရင် **Files → Downloads** ထဲက APK ကိုဖွင့်ပါ။ ပထမအကြိမ်ဆို **Install**၊ အဟောင်းရှိပြီးသားဆို **Update** နှိပ်ပါ။
 
@@ -46,11 +46,13 @@ Android 2.9.13 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
 
 ### ပထမဆုံး ချိတ်ဆက်ပါ
 
-1. **DF VPN** ကိုဖွင့်ပါ။ အသစ်ဆို **အခမဲ့ Key**၊ ဝယ်ထားပြီးသားဆို **ဝယ်ထားသော Plan**၊ Key ရှိပြီးသားဆို **VPN Key ထည့်ရန်** ကိုရွေးပါ။
+1. **DF VPN → ချိတ်ဆက်ရန်** ကိုနှိပ်ပါ။ အကောင့်မရှိရင် **အကောင့်ဖွင့်ရန်**၊ ရှိရင် **အကောင့်ရှိပြီးသားဆို ဝင်ရန်** ကို ရွေးပါ။
 
-2. တောင်းလာရင် မူလအီးမေးလ်နဲ့ ဝင်ပါ။ ဖိတ်ကုဒ်ရှိရင် [အကောင့်သစ်ဖွင့်နည်း](https://dailyfreevpn.com/devices-my.html#invite) ကို အရင်ဖတ်ပါ။
+2. ဝင်ပြီးမှ **အခမဲ့ Key**၊ ဝယ်ထားပြီးသားဆို **ဝယ်ထားသော Plan**၊ Key ရှိပြီးသားဆို **VPN Key ထည့်ရန်** ကိုရွေးပါ။
 
-3. **ချိတ်ဆက်ရန်** ကိုနှိပ်ပြီး Android ရဲ့ VPN တောင်းဆိုမှုကို စစ်ကာ အတည်ပြုပါ။ အချိန်စတင်ရေတွက်ရင် လိုင်းစစ်ပါ။ ရပ်ရန် **Disconnect** နှိပ်ပါ။
+3. အရင်စက်က အလိုအလျောက် ထွက်ပါမယ်။ ဖိတ်ကုဒ်ရှိရင် [အကောင့်သစ်ဖွင့်နည်း](https://dailyfreevpn.com/devices-my.html#invite) ကို အရင်ဖတ်ပါ။
+
+4. **ချိတ်ဆက်ရန်** ကိုနှိပ်ပြီး Android ရဲ့ VPN တောင်းဆိုမှုကို စစ်ကာ အတည်ပြုပါ။ အချိန်စတင်ရေတွက်ရင် လိုင်းစစ်ပါ။ ရပ်ရန် **Disconnect** နှိပ်ပါ။
 
 > အပ်ဒိတ်ရှိရင် App ထဲက Settings → Check for updates ကိုသုံးပါ။ လက်ရှိ App ကို မဖျက်ပါနဲ့။ [Android အက်ပ်ထည့်နည်း](https://support.google.com/android/answer/9457058?hl=en)
 
@@ -142,11 +144,13 @@ Desktop ပတ်ဝန်းကျင်မှာ **Terminal** ဖွင့်�
 
 **VPN Key** က စက်ချိတ်ဖို့သုံးတဲ့ လျှို့ဝှက်လိပ်စာပါ။ ဥပမာ `ss://` သို့မဟုတ် `vless://` နဲ့ စပါတယ်။ ဖိတ်ကုဒ်၊ အီးမေးလ်အတည်ပြုကုဒ်နဲ့ အမှာစာနံပါတ်တွေကို VPN Key အကွက်ထဲ မထည့်ပါနဲ့။
 
+> အကောင့်တစ်ခု တစ်ကြိမ်မှာ တစ်စက်သာ ဝင်နိုင်ပါတယ်။ ဒီမှာ အတည်ပြုဝင်လိုက်ရင် အရင်ဝင်ထားတဲ့ App ဒါမှမဟုတ် Browser က ထွက်ပါမယ်။
+
 ### ဝယ်ထားပြီးသားဆိုရင်
 
 1. Laptop ပေါ်က Browser မှာ [DailyFreeVPN → ဝယ်ထားသော Plan](https://dailyfreevpn.com/#/mine) ကိုဖွင့်ပါ။ အကောင့်မဝင်ရသေးရင် Android မှာ သုံးခဲ့တဲ့ မူလအီးမေးလ်နဲ့ ဝင်ပါ။
 
-2. သက်တမ်းရှိတဲ့ အတည်ပြုပြီးသား Plan ကိုနှိပ်ပါ။ စက်အများအတွက် ဝယ်ထားရင် ကိုယ့်စက်အတွက် သီးခြားနံပါတ်ကို ရွေးပါ။
+2. သက်တမ်းရှိတဲ့ အတည်ပြုပြီးသား Plan ကိုနှိပ်ပါ။ ပိုင်ရှင်အတွက် စက် ၁ ကိုပဲ သုံးပါ။ ကျန်နေရာတွေအတွက် [အဖွဲ့ဝင်ဖိတ်ပါ](https://dailyfreevpn.com/devices-my.html#invite)။
 
 3. **Key ကူးယူရန်** ကိုနှိပ်ပါ။ ကူးမရရင် **Key ကြည့်ရန် / QR** ကိုဖွင့်ပြီး စာကြောင်းအပြည့်ကို ရွေးကူးပါ။ [Desktop App](https://dailyfreevpn.com/devices-my.html#connect) ကို ပြန်ဖွင့်ပါ။
 
@@ -204,6 +208,12 @@ Desktop ပတ်ဝန်းကျင်မှာ **Terminal** ဖွင့်�
 
 > အခမဲ့ဆုက စက်တစ်လုံးစာ Outline Plan ပါ။ ဖိတ်သူရဲ့ လက်ကျန်ဆုရက်ပေါ် ထပ်ပေါင်းပါတယ်။ Gmail တစ်ခုအတွက် ပထမဆုံးစာရင်းသွင်းဆု တစ်ကြိမ်ပဲ ရပါတယ်။ အကောင့်ဖျက်ပြီး ပြန်ဖွင့်လည်း ထပ်မရပါ။
 
+### Plus နဲ့ Family မှာ အဖွဲ့ဝင် ဖိတ်နည်း
+
+- ပိုင်ရှင်က **ဝယ်ထားသော Plan → စက်နှင့် အဖွဲ့ဝင်များ → အဖွဲ့ဝင် ဖိတ်ရန်** ကိုနှိပ်ပါ။ Plus မှာ ၂ ယောက်၊ Family မှာ ၄ ယောက် ဖိတ်နိုင်ပါတယ်။
+
+- တစ်ယောက်စီကို သီးသန့်ကုဒ်ပို့ပါ။ လက်ခံသူက ကိုယ်ပိုင်အကောင့်နဲ့ **My Plans → Join with invite code** မှာ ၁၅ မိနစ်အတွင်း ထည့်ပါ။ အခမဲ့ဆုကုဒ်နဲ့ မတူပါ။
+
 ## 09 · အခြားစက်တွေမှာ သုံးနိုင်မလား
 
 **စက်ရဲ့ စနစ်နဲ့ ကန့်သတ်ချက်**
@@ -216,7 +226,7 @@ Desktop ပတ်ဝန်းကျင်မှာ **Terminal** ဖွင့်�
 
 ### Android TV၊ Google TV၊ TV Box နဲ့ Fire Tablet
 
-- Settings → About မှာ OS ကြည့်ပါ။ Android အခြေခံပြီး APK ထည့်သွင်းခွင့်နဲ့ VPN ခွင့်ပြုချက် နှစ်မျိုးလုံး ပံ့ပိုးမှ [Universal APK](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=29) ကို စမ်းနိုင်ပါတယ်။ [Android TV App လမ်းညွှန်](https://support.google.com/androidtv/answer/6121463?hl=en-GB)
+- Settings → About မှာ OS ကြည့်ပါ။ Android အခြေခံပြီး APK ထည့်သွင်းခွင့်နဲ့ VPN ခွင့်ပြုချက် နှစ်မျိုးလုံး ပံ့ပိုးမှ [Universal APK](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=30) ကို စမ်းနိုင်ပါတယ်။ [Android TV App လမ်းညွှန်](https://support.google.com/androidtv/answer/6121463?hl=en-GB)
 
 - စက်ပိုင်ရှင်ခွင့်ပြုတဲ့နည်းနဲ့ ဖိုင်ကို စက်ထဲသွင်းပြီး Files ကနေဖွင့်ပါ။ Remote နဲ့ ရွေးမရရင် စက်လက်ခံတဲ့ Keyboard / Mouse ကို သုံးပါ။ Google မပါရင် အီးမေးလ်အတည်ပြုနည်းကို ရွေးပါ။ မော်ဒယ်တိုင်းမှာ မစမ်းရသေးပါ။
 
@@ -268,7 +278,7 @@ Downloads ထဲမှာ ညာနှိပ်ပြီး **Open in Terminal**
 
 ### ချိတ်မရရင်
 
-- VPN ဖြုတ်ပြီး အင်တာနက်အရင် စမ်းပါ။ အခြား VPN တစ်ခု ဖွင့်ထားရင် ပိတ်ပါ။ **My Plans** မှာ သက်တမ်း၊ စက်နံပါတ်နဲ့ အတည်ပြုအခြေအနေ စစ်ပါ။ Key တစ်ကြောင်းလုံးကို ပြန်ကူးပါ။
+- VPN ဖြုတ်ပြီး အင်တာနက်အရင် စမ်းပါ။ အခြား VPN တစ်ခု ဖွင့်ထားရင် ပိတ်ပါ။ **My Plans** မှာ သက်တမ်း၊ အကောင့်နဲ့ အတည်ပြုအခြေအနေ စစ်ပါ။ Key တစ်ကြောင်းလုံးကို ပြန်ကူးပါ။
 
 - Desktop တဘ်တင်လို့မရရင် App ကို Quit လုပ်ပြီး ဖိုင်ကနေ ပြန်ဖွင့်ပါ။ ယခင် လိပ်စာဟောင်းကို ပြန်မသုံးပါနဲ့။ Android မှာ လိုင်းစစ်တဲ့ ခလုတ် နှိပ်ပါ။
 
