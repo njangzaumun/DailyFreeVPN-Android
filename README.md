@@ -1,14 +1,14 @@
-# DailyFreeVPN 3.0.4
+# DailyFreeVPN 3.0.5
 
-**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/40/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
+**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/41/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
 
 ဖုန်းနဲ့ Android Tablet မှာ ကိုယ့်အကောင့်နဲ့ ဝင်ပြီး VPN ချိတ်နိုင်ပါပြီ။ အရင်သုံးခဲ့တဲ့ Key နဲ့ QR တွေကို ပြန်သုံးလို့မရတော့ပါ။ အရင်ဝယ်ထားတဲ့ Plan ရှိရင် မူလအကောင့်နဲ့ ပြန်ဝင်ပြီး ဝယ်ထားသော Plan မှာ စစ်ပါ။
 
-<img src="Home-3.0.4.png" width="280" alt="DailyFreeVPN 3.0.4 on Android">
+<img src="Home-3.0.5.png" width="280" alt="DailyFreeVPN 3.0.5 on Android">
 
-## 3.0.4 မှာ ပြောင်းထားတာတွေ
+## 3.0.5 မှာ ပြောင်းထားတာတွေ
 
-- ချိတ်ဆက်နည်းကို အလိုအလျောက်၊ UDP၊ TCP ထဲက ရွေးနိုင်ပါတယ်။ VPN မသုံးမယ့် App တွေကို ရွေးပြီး သိမ်းထားရင် နောက်တစ်ကြိမ်ချိတ်တဲ့အခါ အကျိုးသက်ရောက်ပါမယ်။
+- ချိတ်ဆက်ရန် တစ်ချက်နှိပ်ပါ။ လက်ရှိလိုင်းနဲ့ အဆင်ပြေတဲ့ ချိတ်နည်းကို App က အလိုအလျောက် ရွေးပေးပါမယ်။ ချိတ်ပြီးရင် Wi‑Fi သို့မဟုတ် မိုဘိုင်းဒေတာ သုံးနေကြောင်း ပြပါတယ်။ VPN မသုံးမယ့် App တွေကို ရွေးပြီး သိမ်းထားရင် နောက်တစ်ကြိမ်ချိတ်တဲ့အခါ အကျိုးသက်ရောက်ပါမယ်။
 - ပြေစာမပို့ခင် Plan၊ ငွေပမာဏနဲ့ ငွေပေးချေနည်းကို ပြန်စစ်နိုင်ပါတယ်။ ပြင်ချင်ရင် ရွေးထားတဲ့ပုံ မပျောက်ဘဲ ပြန်ထွက်နိုင်ပါတယ်။
 - Plus နဲ့ Family အဖွဲ့ဝင် ဖိတ်တာ၊ ဖယ်တာမလုပ်ခင် နေရာနံပါတ်ကို စစ်ပြီး အတည်ပြုပါ။
 
@@ -41,16 +41,16 @@ Plan ရွေးတာနဲ့ ငွေလွှဲစလစ်တင်တ�
 
 ## ချိတ်ဆက်မှု စစ်ရန်
 
-အရင်ဆုံး ချိတ်ဆက်နည်းကို အလိုအလျောက် ထားပါ။ ပြင်ပ Website တစ်ခုကို ဖွင့်စမ်းပါ။ လိုင်းမရရင် App ထဲက လှိုင်းပုံခလုတ်ကို နှိပ်ပြီး လိုင်းစစ်နိုင်ပါတယ်။ အကူအညီတောင်းတဲ့အခါ စကားဝှက်၊ အီးမေးလ်ကုဒ် မပို့ပါနဲ့။
+ချိတ်ဆက်ပြီးကြောင်း ပြရင် ပြင်ပ Website တစ်ခုကို ဖွင့်စမ်းပါ။ လိုင်းမရရင် App ထဲက လှိုင်းပုံခလုတ်ကို နှိပ်ပြီး လိုင်းစစ်နိုင်ပါတယ်။ အကူအညီတောင်းတဲ့အခါ စကားဝှက်၊ အီးမေးလ်ကုဒ် မပို့ပါနဲ့။
 
 ## Android downloads
 
-Use the Universal APK if you are unsure of the CPU. Install over the existing app to keep your sign-in. Android 8 or newer is required. The 3.0 service uses in-app, account-managed WireGuard connections. Old desktop packages cannot connect to this service.
+Use the Universal APK if you are unsure of the CPU. Install over the existing app to keep your sign-in. Android 8 or newer is required. Tap Connect and the app automatically selects a working route. Old desktop packages cannot connect to this service.
 
 | Android | Direct | GitHub mirror |
 |---|---|---|
-| Universal | [Download](https://dailyfreevpn.com/downloads/android/40/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/f16341e9dcee3e2dfb4f870ac30ee33808a0248b/downloads/DailyFreeVPN-Universal.apk) |
-| ARM | [Download](https://dailyfreevpn.com/downloads/android/40/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/f16341e9dcee3e2dfb4f870ac30ee33808a0248b/downloads/DailyFreeVPN.apk) |
-| Intel | [Download](https://dailyfreevpn.com/downloads/android/40/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/f16341e9dcee3e2dfb4f870ac30ee33808a0248b/downloads/DailyFreeVPN-Intel.apk) |
+| Universal | [Download](https://dailyfreevpn.com/downloads/android/41/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/1df323c6e6ef36de3da47c3e0f87e10cefbec577/downloads/DailyFreeVPN-Universal.apk) |
+| ARM | [Download](https://dailyfreevpn.com/downloads/android/41/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/1df323c6e6ef36de3da47c3e0f87e10cefbec577/downloads/DailyFreeVPN.apk) |
+| Intel | [Download](https://dailyfreevpn.com/downloads/android/41/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/1df323c6e6ef36de3da47c3e0f87e10cefbec577/downloads/DailyFreeVPN-Intel.apk) |
 
 [SHA-256](downloads/SHA256SUMS) · [Help](https://dailyfreevpn.com/help.html) · [Privacy](https://dailyfreevpn.com/shop-privacy.html)
