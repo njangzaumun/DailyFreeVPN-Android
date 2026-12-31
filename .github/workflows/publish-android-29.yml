@@ -1,0 +1,38 @@
+name: Publish verified DailyFreeVPN Android 2.9.13
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-android-29.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'njangzaumun/DailyFreeVPN-Android' && github.event.before == '9ad19e7eccefc06bf591a4ade5a4faff912ef700'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify all original signed packages, then publish together
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd downloads
+          curl --fail --silent --show-error --proto '=https' --max-time 180 --retry 3 -o "$RUNNER_TEMP/DailyFreeVPN-Universal.apk" "https://dailyfreevpn.com/downloads/android/29/DailyFreeVPN.apk"
+          echo "3ce15859d38aac986cfbaa650abb3bae9297b1bf735d01361b712b9f8e69b667  $RUNNER_TEMP/DailyFreeVPN-Universal.apk" | sha256sum -c -
+          cp "$RUNNER_TEMP/DailyFreeVPN-Universal.apk" "DailyFreeVPN-Universal.apk"
+          sha256sum "DailyFreeVPN-Universal.apk" > "DailyFreeVPN-Universal.apk.sha256"
+          git add -- "DailyFreeVPN-Universal.apk" "DailyFreeVPN-Universal.apk.sha256"
+          curl --fail --silent --show-error --proto '=https' --max-time 180 --retry 3 -o "$RUNNER_TEMP/DailyFreeVPN.apk" "https://dailyfreevpn.com/downloads/android/29/DailyFreeVPN-ARM.apk"
+          echo "e4d27a8f1b37c6b76fbe1d91b8a9b2af9351d2bbba8a083d94a62e57aef7d21f  $RUNNER_TEMP/DailyFreeVPN.apk" | sha256sum -c -
+          cp "$RUNNER_TEMP/DailyFreeVPN.apk" "DailyFreeVPN.apk"
+          sha256sum "DailyFreeVPN.apk" > "DailyFreeVPN.apk.sha256"
+          git add -- "DailyFreeVPN.apk" "DailyFreeVPN.apk.sha256"
+          curl --fail --silent --show-error --proto '=https' --max-time 180 --retry 3 -o "$RUNNER_TEMP/DailyFreeVPN-Intel.apk" "https://dailyfreevpn.com/downloads/android/29/DailyFreeVPN-Intel.apk"
+          echo "efc258c48f32b4891eba3da570e51b0bcbc5ca0c9094e0f8cf39fdce908f8f82  $RUNNER_TEMP/DailyFreeVPN-Intel.apk" | sha256sum -c -
+          cp "$RUNNER_TEMP/DailyFreeVPN-Intel.apk" "DailyFreeVPN-Intel.apk"
+          sha256sum "DailyFreeVPN-Intel.apk" > "DailyFreeVPN-Intel.apk.sha256"
+          git add -- "DailyFreeVPN-Intel.apk" "DailyFreeVPN-Intel.apk.sha256"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publish signed DailyFreeVPN 2.9.13 downloads for Universal, ARM and Intel"
+          git push origin HEAD:refs/heads/main
