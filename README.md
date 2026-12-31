@@ -1,5 +1,9 @@
 # DailyFreeVPN
 
+**[စက်ပြောင်းနည်းနှင့် VPN Key](https://dailyfreevpn.com/account-devices.html#my)** · [English](https://dailyfreevpn.com/account-devices.html#en) · [中文](https://dailyfreevpn.com/account-devices.html#zh)
+
+စက်အသစ် သို့မဟုတ် Browser တစ်ခုမှာ အတည်ပြုဝင်ရင် အရင် Login ထွက်သွားပြီး အကောင့်နဲ့ ချိတ်ထားတဲ့ Key အဟောင်းတွေ ရပ်ပါမယ်။ ကိုယ့် Plan ဒါမှမဟုတ် မူလအခမဲ့အစီအစဉ်ကို ပြန်ဖွင့်ပြီး Key အသစ်ကို ရယူပါ။ တခြား VPN App သုံးရင် အဲဒီ Key အသစ်ကို ပြန်ထည့်ပါ။ ထပ်ဝယ်စရာမလိုပါ။ Key၊ QR နဲ့ အီးမေးလ်ကုဒ်ကို မျှဝေပါနဲ့။
+
 ## Laptop နဲ့ Tablet မှာ သုံးရန်
 
 **[စက်အလိုက် မြန်မာလမ်းညွှန်](DEVICES-MM.md)** · [ဝဘ်မှာ ဖတ်ရန်](https://dailyfreevpn.com/devices-my.html) · [PDF ဒေါင်းရန်](https://dailyfreevpn.com/DailyFreeVPN-Guide-MM.pdf)
@@ -8,11 +12,11 @@
 
 Laptop မှာ [Key ရယူနည်း](https://dailyfreevpn.com/devices-my.html#key) နဲ့ [VPN ချိတ်နည်း](https://dailyfreevpn.com/devices-my.html#connect) အတိုင်း လုပ်ပါ။ Windows နဲ့ Linux က Beta ဖြစ်ပြီး macOS က စမ်းသပ်ဆဲ ဖြစ်ပါတယ်။
 
-## Android 8.0+ · v2.9.15
+## Android 8.0+ · v2.9.16
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.3 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
 
-**v2.9.15 · VPN မချိတ်မီ အကောင့်ဝင်ပါ**
+**v2.9.16 · VPN မချိတ်မီ အကောင့်ဝင်ပါ**
 
 **ချိတ်ဆက်ရန် → အကောင့်ဖွင့်ရန်** သို့မဟုတ် **အကောင့်ရှိပြီးသားဆို ဝင်ရန်** ကိုနှိပ်ပြီး အီးမေးလ်ကုဒ် သို့မဟုတ် Google နဲ့ အတည်ပြုပါ။ ကိုယ်တိုင်ထည့်ထားတဲ့ Key နဲ့ သုံးရင်လည်း အကောင့်လိုပါတယ်။ အကောင့်ထွက်ပြီးရင် ဒီစက်မှာ နောက်အကောင့်နဲ့ ပြောင်းဝင်နိုင်ပါတယ်။
 
@@ -132,7 +136,7 @@ These screens use synthetic accounts in an isolated Android test build.
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.15 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.16 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.3 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.9 MB** — ARMv7 and ARM64 Android phones and tablets.
@@ -148,7 +152,7 @@ Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is
 
 <img src="Tablet.png" width="640" alt="Android Tablet စမ်းသပ်ချိတ်ဆက်ပုံ">
 
-## Android 2.9.15 · အသုံးပြုစည်းကမ်းများ
+## Android 2.9.16 · အသုံးပြုစည်းကမ်းများ
 
 **အကူအညီ → အသုံးပြုစည်းကမ်းများ** မှာ အခမဲ့နဲ့ အစမ်းသုံးခွင့်၊ Plan နဲ့ စက်ကန့်သတ်ချက်၊ ငွေပေးချေမှု၊ Plan ပြန်ယူနည်း၊ ငွေပြန်အမ်းမှု၊ အကောင့်လုံခြုံရေးနဲ့ အသုံးပြုရာမှာ လိုက်နာရမယ့်အချက်တွေကို အင်တာနက်မလိုဘဲ ဖတ်နိုင်ပါတယ်။ အခမဲ့ Key ယူတဲ့အခါ၊ Plan ဝယ်တဲ့အခါနဲ့ ပြေစာတင်တဲ့အခါမှာလည်း သက်ဆိုင်ရာ စည်းကမ်းတွေကို တိုက်ရိုက်ဖတ်နိုင်ပါတယ်။
 
@@ -295,9 +299,9 @@ Check the package hashes below or use [SHA256SUMS](downloads/SHA256SUMS).
 ## Verify the download
 
 - Android package `com.dailyfreevpn.shop` (version code 23)
-- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `f46c66f649d7e5bb9aa600602165242e7baf495b28c139ff9d491d36d4054759`
-- ARM APK SHA-256 `70172bd6a03c0fcedabfeed047a5a2f49cfd017623ad00e02213c9745afedae9`
-- Intel APK SHA-256 `c40d735c2b970f59037f7c90c48b7f745c59c07e7fdc3c8b178f0fd498dafcf1`
+- Universal APK (GitHub and dailyfreevpn.com) SHA-256 `df0c55c2f912dd18eb4dc4cc61105317a1537f31b32516d2b0e0a11d0064a9dd`
+- ARM APK SHA-256 `ee5c9c934159f95170b3d995a963017460279595a5faa6f327f391e2b760040a`
+- Intel APK SHA-256 `dfae9d09b5f4b424c66d4057de1688b05ce8e07c38deaef4e98727442b314482`
 - Signing certificate SHA-256 `759c7053d25bde438107f65bbe934666991df5ee033e02a69900f7f40a75842c`
 
 ## Third-party software

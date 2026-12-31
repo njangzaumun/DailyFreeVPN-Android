@@ -2,7 +2,7 @@
 
 [ဖတ်ရန်](https://dailyfreevpn.com/devices-my.html) · [PDF ဒေါင်းရန်](https://dailyfreevpn.com/DailyFreeVPN-Guide-MM.pdf)
 
-Android 2.9.15 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
+Android 2.9.16 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
 
 ## 01 · စက်အလိုက် ဖိုင်ရွေးနည်း
 
@@ -12,7 +12,7 @@ Android 2.9.15 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
 
 ### ဘယ်စက်အတွက် ဘယ်ဖိုင်လဲ
 
-- **Android Tablet၊ ဖုန်း** · Android 8 နဲ့အထက်ဆို [Universal APK](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=31) ယူပါ။ [ထည့်သွင်းနည်း](https://dailyfreevpn.com/devices-my.html#android)
+- **Android Tablet၊ ဖုန်း** · Android 8 နဲ့အထက်ဆို [Universal APK](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=32) ယူပါ။ [ထည့်သွင်းနည်း](https://dailyfreevpn.com/devices-my.html#android)
 
 - **Windows Laptop၊ Surface၊ PC** · စက်အများစုမှာ [Windows x64 ZIP](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Windows-x64.zip) သုံးပါတယ်။ ARM နဲ့ 32-bit စက်တွေအတွက် [ဒီမှာ စစ်ပါ](https://dailyfreevpn.com/devices-my.html#windows)။
 
@@ -38,7 +38,7 @@ Android 2.9.15 · Windows / Linux 1.0.1 beta · macOS 1.0.2 preview
 
 ### ဖိုင်ယူပြီး ထည့်ပါ
 
-1. ဒီစက်ရဲ့ Browser ကနေ [Universal APK · 49.3 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=31) ကိုနှိပ်ပါ။ စက်အမျိုးအစား သေချာသိရင် [ARM · 23.9 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN-ARM.apk) သို့မဟုတ် [Intel / AMD · 26.1 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN-Intel.apk) နဲ့လည်း ရပါတယ်။ တစ်ဖိုင်ပဲ လိုပါတယ်။
+1. ဒီစက်ရဲ့ Browser ကနေ [Universal APK · 49.3 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=32) ကိုနှိပ်ပါ။ စက်အမျိုးအစား သေချာသိရင် [ARM · 23.9 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN-ARM.apk) သို့မဟုတ် [Intel / AMD · 26.1 MB](https://dailyfreevpn.com/downloads/DailyFreeVPN-Intel.apk) နဲ့လည်း ရပါတယ်။ တစ်ဖိုင်ပဲ လိုပါတယ်။
 
 2. ဒေါင်းပြီးရင် **Files → Downloads** ထဲက APK ကိုဖွင့်ပါ။ ပထမအကြိမ်ဆို **Install**၊ အဟောင်းရှိပြီးသားဆို **Update** နှိပ်ပါ။
 
@@ -144,7 +144,9 @@ Desktop ပတ်ဝန်းကျင်မှာ **Terminal** ဖွင့်�
 
 **VPN Key** က စက်ချိတ်ဖို့သုံးတဲ့ လျှို့ဝှက်လိပ်စာပါ။ ဥပမာ `ss://` သို့မဟုတ် `vless://` နဲ့ စပါတယ်။ ဖိတ်ကုဒ်၊ အီးမေးလ်အတည်ပြုကုဒ်နဲ့ အမှာစာနံပါတ်တွေကို VPN Key အကွက်ထဲ မထည့်ပါနဲ့။
 
-> အကောင့်တစ်ခု တစ်ကြိမ်မှာ တစ်စက်သာ ဝင်နိုင်ပါတယ်။ ဒီမှာ အတည်ပြုဝင်လိုက်ရင် အရင်ဝင်ထားတဲ့ App ဒါမှမဟုတ် Browser က ထွက်ပါမယ်။
+**[စက်ပြောင်းနည်းနှင့် VPN Key](https://dailyfreevpn.com/account-devices.html#my)** · [English](https://dailyfreevpn.com/account-devices.html#en) · [中文](https://dailyfreevpn.com/account-devices.html#zh)
+
+စက်အသစ် သို့မဟုတ် Browser တစ်ခုမှာ အတည်ပြုဝင်ရင် အရင် Login ထွက်သွားပြီး အကောင့်နဲ့ ချိတ်ထားတဲ့ Key အဟောင်းတွေ ရပ်ပါမယ်။ ကိုယ့် Plan ဒါမှမဟုတ် မူလအခမဲ့အစီအစဉ်ကို ပြန်ဖွင့်ပြီး Key အသစ်ကို ရယူပါ။ တခြား VPN App သုံးရင် အဲဒီ Key အသစ်ကို ပြန်ထည့်ပါ။ ထပ်ဝယ်စရာမလိုပါ။ Key၊ QR နဲ့ အီးမေးလ်ကုဒ်ကို မျှဝေပါနဲ့။
 
 ### ဝယ်ထားပြီးသားဆိုရင်
 
@@ -226,7 +228,7 @@ Desktop ပတ်ဝန်းကျင်မှာ **Terminal** ဖွင့်�
 
 ### Android TV၊ Google TV၊ TV Box နဲ့ Fire Tablet
 
-- Settings → About မှာ OS ကြည့်ပါ။ Android အခြေခံပြီး APK ထည့်သွင်းခွင့်နဲ့ VPN ခွင့်ပြုချက် နှစ်မျိုးလုံး ပံ့ပိုးမှ [Universal APK](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=31) ကို စမ်းနိုင်ပါတယ်။ [Android TV App လမ်းညွှန်](https://support.google.com/androidtv/answer/6121463?hl=en-GB)
+- Settings → About မှာ OS ကြည့်ပါ။ Android အခြေခံပြီး APK ထည့်သွင်းခွင့်နဲ့ VPN ခွင့်ပြုချက် နှစ်မျိုးလုံး ပံ့ပိုးမှ [Universal APK](https://dailyfreevpn.com/downloads/DailyFreeVPN.apk?v=32) ကို စမ်းနိုင်ပါတယ်။ [Android TV App လမ်းညွှန်](https://support.google.com/androidtv/answer/6121463?hl=en-GB)
 
 - စက်ပိုင်ရှင်ခွင့်ပြုတဲ့နည်းနဲ့ ဖိုင်ကို စက်ထဲသွင်းပြီး Files ကနေဖွင့်ပါ။ Remote နဲ့ ရွေးမရရင် စက်လက်ခံတဲ့ Keyboard / Mouse ကို သုံးပါ။ Google မပါရင် အီးမေးလ်အတည်ပြုနည်းကို ရွေးပါ။ မော်ဒယ်တိုင်းမှာ မစမ်းရသေးပါ။
 
