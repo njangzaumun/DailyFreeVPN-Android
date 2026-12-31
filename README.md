@@ -1,15 +1,15 @@
-# DailyFreeVPN 3.0.2
+# DailyFreeVPN 3.0.3
 
-**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
+**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/39/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
 
 ဖုန်းနဲ့ Android Tablet မှာ ကိုယ့်အကောင့်နဲ့ ဝင်ပြီး VPN ချိတ်နိုင်ပါပြီ။ အရင်သုံးခဲ့တဲ့ Key နဲ့ QR တွေကို ပြန်သုံးလို့မရတော့ပါ။ အရင်ဝယ်ထားတဲ့ Plan ရှိရင် မူလအကောင့်နဲ့ ပြန်ဝင်ပြီး ဝယ်ထားသော Plan မှာ စစ်ပါ။
 
-<img src="Home-3.0.1.png" width="280" alt="DailyFreeVPN 3.0.2 on Android">
+<img src="Home-3.0.3.png" width="280" alt="DailyFreeVPN 3.0.3 on Android">
 
 ## စသုံးရန်
 
 1. အရင် App ရှိပြီးသားဆိုရင် မဖျက်ဘဲ Update လုပ်ပါ။ မရှိသေးရင် အပေါ်က Android ဖိုင်ကို Install လုပ်ပါ။
-2. ချိတ်ဆက်ရန် နှိပ်ပြီး အကောင့်ဝင်ပါ။ အကောင့်မရှိသေးရင် အကောင့်ဖွင့်ပြီး အီးမေးလ်ကို အတည်ပြုပါ။
+2. ချိတ်ဆက်ရန် နှိပ်ပြီး အကောင့်ဝင်ပါ။ ညာဘက်အပေါ်က Profile မှာလည်း အကောင့်ဝင်နိုင်ပါတယ်။ အကောင့်မရှိသေးရင် အကောင့်ဖွင့်ပြီး အီးမေးလ်ကို အတည်ပြုပါ။
 3. နေ့စဉ် အခမဲ့ 1 GB ဒါမှမဟုတ် သက်တမ်းရှိတဲ့ Plan ကို ရွေးပါ။ ပထမဆုံးအကြိမ်မှာ Android ရဲ့ VPN ချိတ်ဆက်ခွင့်ကို လက်ခံပါ။
 4. အချိန်စတင်ရေတွက်ပြီး ချိတ်ဆက်ပြီးကြောင်း ပြရင် အသုံးပြုနိုင်ပါပြီ။ ရပ်ဖို့ အလယ်ခလုတ်ကို ထပ်နှိပ်ပါ။
 
@@ -33,14 +33,18 @@
 
 Plan ရွေးတာနဲ့ ငွေလွှဲစလစ်တင်တာကို App ဒါမှမဟုတ် [Website](https://dailyfreevpn.com/#/mine) ထဲမှာ လုပ်ပါ။ Admin က ဘဏ်စာရင်းစစ်ပြီးမှ အတည်ပြုပါမယ်။ စလစ်ကို Bot ထဲ တိုက်ရိုက် မပို့ပါနဲ့။ အကူအညီလိုရင် [Messenger](https://m.me/dailyfreevpn) သို့မဟုတ် [အီးမေးလ်](mailto:support@dailyfreevpn.com) ကနေ ဆက်သွယ်နိုင်ပါတယ်။
 
+## ချိတ်ဆက်မှု စစ်ရန်
+
+အရင်ဆုံး ချိတ်ဆက်နည်းကို အလိုအလျောက် ထားပါ။ ပြင်ပ Website တစ်ခုကို ဖွင့်စမ်းပါ။ လိုင်းမရရင် App ထဲက လှိုင်းပုံခလုတ်ကို နှိပ်ပြီး လိုင်းစစ်နိုင်ပါတယ်။ အကူအညီတောင်းတဲ့အခါ စကားဝှက်၊ အီးမေးလ်ကုဒ် မပို့ပါနဲ့။
+
 ## Android downloads
 
 Use the Universal APK if you are unsure of the CPU. Install over the existing app to keep your sign-in. Android 8 or newer is required. The 3.0 service uses in-app, account-managed WireGuard connections. Old desktop packages cannot connect to this service.
 
 | Android | Direct | GitHub mirror |
 |---|---|---|
-| Universal | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN-Universal.apk) |
-| ARM | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN.apk) |
-| Intel | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN-Intel.apk) |
+| Universal | [Download](https://dailyfreevpn.com/downloads/android/39/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5833aef34777080ecc7c7f12ee40f4988f878794/downloads/DailyFreeVPN-Universal.apk) |
+| ARM | [Download](https://dailyfreevpn.com/downloads/android/39/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5833aef34777080ecc7c7f12ee40f4988f878794/downloads/DailyFreeVPN.apk) |
+| Intel | [Download](https://dailyfreevpn.com/downloads/android/39/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5833aef34777080ecc7c7f12ee40f4988f878794/downloads/DailyFreeVPN-Intel.apk) |
 
 [SHA-256](downloads/SHA256SUMS) · [Help](https://dailyfreevpn.com/help.html) · [Privacy](https://dailyfreevpn.com/shop-privacy.html)
