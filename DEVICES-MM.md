@@ -16,4 +16,10 @@
 
 Windows၊ macOS၊ Linux၊ iPhone နဲ့ iPad အတွက် 3.0.3 ကို ဖြန့်ချိမထားသေးပါ။ Browser မှာ ဝဘ်ဆိုက်ကို ဖွင့်ရုံနဲ့ VPN မချိတ်ပါ။ အရင်ဗားရှင်းအတွက် ထုတ်ထားတဲ့ ဖိုင်နဲ့ Key တွေကို သုံးလို့မရတော့ပါ။
 
+## Website မြင်ကွင်းများ
+
+- [Android ဖုန်း](Web-Android-3.0.3.png)
+- [Android Tablet](Web-Tablet-3.0.3.png)
+- [Laptop](Web-Computer-3.0.3.png)
+
 [ပင်မစာမျက်နှာ](README.md) · [အကူအညီ](https://dailyfreevpn.com/help.html#my)
