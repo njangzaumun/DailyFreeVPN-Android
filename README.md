@@ -1,5 +1,13 @@
 # DailyFreeVPN
 
+## Laptop နဲ့ Tablet မှာ သုံးရန်
+
+**[စက်အလိုက် မြန်မာလမ်းညွှန်](DEVICES-MM.md)** · [ဝဘ်မှာ ဖတ်ရန်](https://dailyfreevpn.com/devices-my.html) · [PDF ဒေါင်းရန်](https://dailyfreevpn.com/DailyFreeVPN-Guide-MM.pdf)
+
+[Android Tablet](https://dailyfreevpn.com/devices-my.html#android) · [Windows](https://dailyfreevpn.com/devices-my.html#windows) · [Linux](https://dailyfreevpn.com/devices-my.html#linux) · [Mac စမ်းသပ်ဗားရှင်း](https://dailyfreevpn.com/devices-my.html#mac) · [Chromebook / TV](https://dailyfreevpn.com/devices-my.html#other)
+
+Laptop မှာ [Key ရယူနည်း](https://dailyfreevpn.com/devices-my.html#key) နဲ့ [VPN ချိတ်နည်း](https://dailyfreevpn.com/devices-my.html#connect) အတိုင်း လုပ်ပါ။ Windows နဲ့ Linux က Beta ဖြစ်ပြီး macOS က စမ်းသပ်ဆဲ ဖြစ်ပါတယ်။
+
 ## Android 8.0+ · v2.9.13
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.3 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
