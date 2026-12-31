@@ -1,10 +1,16 @@
-# DailyFreeVPN 3.0.3
+# DailyFreeVPN 3.0.4
 
-**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/39/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
+**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/40/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
 
 ဖုန်းနဲ့ Android Tablet မှာ ကိုယ့်အကောင့်နဲ့ ဝင်ပြီး VPN ချိတ်နိုင်ပါပြီ။ အရင်သုံးခဲ့တဲ့ Key နဲ့ QR တွေကို ပြန်သုံးလို့မရတော့ပါ။ အရင်ဝယ်ထားတဲ့ Plan ရှိရင် မူလအကောင့်နဲ့ ပြန်ဝင်ပြီး ဝယ်ထားသော Plan မှာ စစ်ပါ။
 
-<img src="Home-3.0.3.png" width="280" alt="DailyFreeVPN 3.0.3 on Android">
+<img src="Home-3.0.4.png" width="280" alt="DailyFreeVPN 3.0.4 on Android">
+
+## 3.0.4 မှာ ပြောင်းထားတာတွေ
+
+- ချိတ်ဆက်နည်းကို အလိုအလျောက်၊ UDP၊ TCP ထဲက ရွေးနိုင်ပါတယ်။ VPN မသုံးမယ့် App တွေကို ရွေးပြီး သိမ်းထားရင် နောက်တစ်ကြိမ်ချိတ်တဲ့အခါ အကျိုးသက်ရောက်ပါမယ်။
+- ပြေစာမပို့ခင် Plan၊ ငွေပမာဏနဲ့ ငွေပေးချေနည်းကို ပြန်စစ်နိုင်ပါတယ်။ ပြင်ချင်ရင် ရွေးထားတဲ့ပုံ မပျောက်ဘဲ ပြန်ထွက်နိုင်ပါတယ်။
+- Plus နဲ့ Family အဖွဲ့ဝင် ဖိတ်တာ၊ ဖယ်တာမလုပ်ခင် နေရာနံပါတ်ကို စစ်ပြီး အတည်ပြုပါ။
 
 ## စသုံးရန်
 
@@ -43,8 +49,8 @@ Use the Universal APK if you are unsure of the CPU. Install over the existing ap
 
 | Android | Direct | GitHub mirror |
 |---|---|---|
-| Universal | [Download](https://dailyfreevpn.com/downloads/android/39/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5833aef34777080ecc7c7f12ee40f4988f878794/downloads/DailyFreeVPN-Universal.apk) |
-| ARM | [Download](https://dailyfreevpn.com/downloads/android/39/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5833aef34777080ecc7c7f12ee40f4988f878794/downloads/DailyFreeVPN.apk) |
-| Intel | [Download](https://dailyfreevpn.com/downloads/android/39/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5833aef34777080ecc7c7f12ee40f4988f878794/downloads/DailyFreeVPN-Intel.apk) |
+| Universal | [Download](https://dailyfreevpn.com/downloads/android/40/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/f16341e9dcee3e2dfb4f870ac30ee33808a0248b/downloads/DailyFreeVPN-Universal.apk) |
+| ARM | [Download](https://dailyfreevpn.com/downloads/android/40/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/f16341e9dcee3e2dfb4f870ac30ee33808a0248b/downloads/DailyFreeVPN.apk) |
+| Intel | [Download](https://dailyfreevpn.com/downloads/android/40/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/f16341e9dcee3e2dfb4f870ac30ee33808a0248b/downloads/DailyFreeVPN-Intel.apk) |
 
 [SHA-256](downloads/SHA256SUMS) · [Help](https://dailyfreevpn.com/help.html) · [Privacy](https://dailyfreevpn.com/shop-privacy.html)
