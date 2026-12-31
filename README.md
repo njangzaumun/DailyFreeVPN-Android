@@ -1,10 +1,10 @@
-# DailyFreeVPN 3.0.0
+# DailyFreeVPN 3.0.1
 
-**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/35/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
+**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/37/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
 
 ဖုန်းနဲ့ Android Tablet မှာ ကိုယ့်အကောင့်နဲ့ ဝင်ပြီး VPN ချိတ်နိုင်ပါပြီ။ အရင်သုံးခဲ့တဲ့ Key နဲ့ QR တွေကို ပြန်သုံးလို့မရတော့ပါ။ အရင်ဝယ်ထားတဲ့ Plan ရှိရင် မူလအကောင့်နဲ့ ပြန်ဝင်ပြီး ဝယ်ထားသော Plan မှာ စစ်ပါ။
 
-<img src="Home-3.0.0.png" width="280" alt="DailyFreeVPN 3.0.0 on Android">
+<img src="Home-3.0.1.png" width="280" alt="DailyFreeVPN 3.0.1 on Android">
 
 ## စသုံးရန်
 
@@ -17,9 +17,15 @@
 
 | Plan | ပိုင်ရှင်အပါအဝင် | လစဉ် | နှစ်စဉ် |
 |---|---:|---:|---:|
-| Personal | ၁ ဦး | ၃,၀၀၀ ကျပ် | ၂၇,၀၀၀ ကျပ် |
-| Plus | ၃ ဦး | ၇,၅၀၀ ကျပ် | ၆၇,၅၀၀ ကျပ် |
-| Family | ၅ ဦး | ၁၂,၀၀၀ ကျပ် | ၁၀၈,၀၀၀ ကျပ် |
+| Personal | ၁ ဦး | ၅,၀၀၀ ကျပ် | ၄၅,၀၀၀ ကျပ် |
+| Plus | ၃ ဦး | ၁၂,၅၀၀ ကျပ် | ၁၁၂,၅၀၀ ကျပ် |
+| Family | ၅ ဦး | ၂၀,၀၀၀ ကျပ် | ၁၈၀,၀၀၀ ကျပ် |
+
+## အခမဲ့အသုံးပြုခွင့်
+
+- နေ့စဉ် 1 GB ကို App ထဲက အခမဲ့ Plan မှာ ရယူပါ။
+- **သူငယ်ချင်းဖိတ်ရန်** ကိုနှိပ်ပြီး လင့်ခ် ဒါမှမဟုတ် ကုဒ်ကို မျှဝေပါ။ သူငယ်ချင်းက ဖိတ်ကုဒ်သုံးပြီး ကိုယ်ပိုင် Gmail နဲ့ DailyFreeVPN အကောင့်ကို ပထမဆုံး ဖွင့်အတည်ပြုတဲ့အခါ နှစ်ယောက်လုံး ၇ ရက်စီ အခမဲ့ရပါတယ်။ အကောင့်ဟောင်းဖျက်ပြီး ပြန်ဖွင့်ရင် ဖိတ်ဆု ထပ်မရပါ။
+- Plus နဲ့ Family အဖွဲ့ဝင်ဖိတ်စာကို Plan မျှဝေဖို့ သီးသန့်သုံးပါ။
 
 ## Android downloads
 
@@ -27,8 +33,8 @@ Use the Universal APK if you are unsure of the CPU. Install over the existing ap
 
 | Android | Direct | GitHub mirror |
 |---|---|---|
-| Universal | [Download](https://dailyfreevpn.com/downloads/android/35/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5ac05d28fadaa5df59b2362083056d5381b6e043/downloads/DailyFreeVPN-Universal.apk) |
-| ARM | [Download](https://dailyfreevpn.com/downloads/android/35/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5ac05d28fadaa5df59b2362083056d5381b6e043/downloads/DailyFreeVPN.apk) |
-| Intel | [Download](https://dailyfreevpn.com/downloads/android/35/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/5ac05d28fadaa5df59b2362083056d5381b6e043/downloads/DailyFreeVPN-Intel.apk) |
+| Universal | [Download](https://dailyfreevpn.com/downloads/android/37/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/main/downloads/DailyFreeVPN-Universal.apk) |
+| ARM | [Download](https://dailyfreevpn.com/downloads/android/37/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/main/downloads/DailyFreeVPN.apk) |
+| Intel | [Download](https://dailyfreevpn.com/downloads/android/37/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/main/downloads/DailyFreeVPN-Intel.apk) |
 
 [SHA-256](downloads/SHA256SUMS) · [Help](https://dailyfreevpn.com/help.html) · [Privacy](https://dailyfreevpn.com/shop-privacy.html)
