@@ -1,10 +1,14 @@
 # DailyFreeVPN · Downloads
 
-## Android 8.0+ · v2.9.12
+## Android 8.0+ · v2.9.13
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.3 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
 
-**v2.9.12 · သူငယ်ချင်းဖိတ်ရန်**
+**v2.9.13 · မျက်နှာပြင်အရွယ်အစားအလိုက် ပြသမှု**
+
+ဖုန်းအရွယ်အစားနဲ့ စာလုံးအကြီးအသေးအလိုက် ချိတ်ဆက်ခလုတ်နဲ့ နေရာလွတ်ကို အလိုအလျောက်ညှိပေးပါတယ်။ အလျားလိုက်သုံးရင် နေရာလုံလောက်ပါက ခလုတ်တွေကို နှစ်ကော်လံနဲ့ ပြပေးပါတယ်။ စာလုံးအရမ်းကြီးထားရင် အောက်ကို ဆွဲကြည့်နိုင်ပါတယ်။
+
+**သူငယ်ချင်းဖိတ်ရန်**
 
 ၁။ **Plan ဝယ်ရန်** နဲ့ **အခမဲ့ Key** အောက်က **သူငယ်ချင်းဖိတ်ရန်** ကို နှိပ်ပြီး ကိုယ်ပိုင်လင့်ခ် သို့မဟုတ် ကုဒ်ကို ပို့ပါ။
 
@@ -104,7 +108,7 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.12 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.13 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.3 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.9 MB** — ARMv7 and ARM64 Android phones and tablets.
