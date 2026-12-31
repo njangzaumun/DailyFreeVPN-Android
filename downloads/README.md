@@ -8,11 +8,11 @@
 
 Laptop မှာ [Key ရယူနည်း](https://dailyfreevpn.com/devices-my.html#key) နဲ့ [VPN ချိတ်နည်း](https://dailyfreevpn.com/devices-my.html#connect) အတိုင်း လုပ်ပါ။ Windows နဲ့ Linux က Beta ဖြစ်ပြီး macOS က စမ်းသပ်ဆဲ ဖြစ်ပါတယ်။
 
-## Android 8.0+ · v2.9.14
+## Android 8.0+ · v2.9.15
 
 **[⬇ Universal APK ဒေါင်းရန် · 49.3 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
 
-**v2.9.14 · VPN မချိတ်မီ အကောင့်ဝင်ပါ**
+**v2.9.15 · VPN မချိတ်မီ အကောင့်ဝင်ပါ**
 
 **ချိတ်ဆက်ရန် → အကောင့်ဖွင့်ရန်** သို့မဟုတ် **အကောင့်ရှိပြီးသားဆို ဝင်ရန်** ကိုနှိပ်ပြီး အီးမေးလ်ကုဒ် သို့မဟုတ် Google နဲ့ အတည်ပြုပါ။ ကိုယ်တိုင်ထည့်ထားတဲ့ Key နဲ့ သုံးရင်လည်း အကောင့်လိုပါတယ်။ အကောင့်ထွက်ပြီးရင် ဒီစက်မှာ နောက်အကောင့်နဲ့ ပြောင်းဝင်နိုင်ပါတယ်။
 
@@ -126,7 +126,7 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.14 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.15 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
 - **Universal · 49.3 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
 - **ARM · 23.9 MB** — ARMv7 and ARM64 Android phones and tablets.
