@@ -1,8 +1,16 @@
 # DailyFreeVPN · Downloads
 
-## Android 8.0+ · v2.9.8
+## Android 8.0+ · v2.9.11
 
-**[⬇ Universal APK ဒေါင်းရန် · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+**[⬇ Universal APK ဒေါင်းရန် · 49.3 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)**
+
+**v2.9.11 · တိုက်ရိုက် အကူအညီ**
+
+အကောင့်ဝင်ပြီး **အကူအညီ → တိုက်ရိုက် အကူအညီ → အကူအညီတောင်းမယ်** ကို ရွေးပါ။ ဝန်ထမ်းက သင့်အကောင့် ID ကို မြင်ရပါမယ်။ ဝန်ထမ်း လက်ခံပြီးမှ **ဒီစာမျက်နှာ မျှဝေမယ်** ကို နှိပ်ရင် VPN အခြေအနေ၊ လိုင်းစစ်ဆေးချက်၊ အက်ပ်ဗားရှင်း၊ ဘာသာစကားနဲ့ အကူအညီစာမျက်နှာကို ၁၀ မိနစ်အထိ မျှဝေပါမယ်။ **ရပ်မယ်** ကို နှိပ်နိုင်သလို စာမျက်နှာက ထွက်လည်း ရပါတယ်။ ဖုန်းမျက်နှာပြင်၊ Key နဲ့ ကိုယ်ရေးစာတွေ မပို့ပါဘူး။ ဝန်ထမ်းက ခလုတ်ကို ညွှန်ပြနိုင်ပြီး သင်ကိုယ်တိုင်ပဲ နှိပ်နိုင်ပါတယ်။
+
+Sign in and choose **Help → Live support → Request help**. Support sees your account ID. Once someone responds, **Share this panel** lets them see the help page, VPN status, connection test result, app build and language for up to ten minutes. Support can point to a button. Only you can press it. No screenshots, keys or messages are shared. Tap **Stop sharing** or leave the panel to end the session.
+
+登录后选择 **帮助 → 在线协助 → 请求协助**。客服会看到你的账户 ID。客服接单后，只有你确认共享，客服才能看到协助页面、VPN 状态、连接测试结果、应用版本和语言，最长 10 分钟。客服只能指示按钮，由你自己点击。不会共享屏幕截图、密钥或消息。点按 **停止共享** 或离开页面即可结束。
 
 **v2.9.8** · ပင်မစာမျက်နှာထိပ်က **ဆက်တင်များ** ကို နှိပ်ပါ။ ဘာသာစကားရွေးဖို့၊ VPN လိုင်းစစ်ဖို့၊ အသိပေးချက်နဲ့ Android VPN ဆက်တင်တွေ ပြင်ဖို့၊ ဗားရှင်းအသစ် စစ်ဖို့ တစ်နေရာတည်းမှာ ရပါပြီ။
 
@@ -71,8 +79,8 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 
 | APK ဒေါင်းရန် | သင့်စက်နဲ့ ကိုက်ညီတဲ့ဖိုင် |
 | --- | --- |
-| **[Universal · 49.2 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)** | **အကြံပြုဖိုင်** · ARM နဲ့ Intel နှစ်မျိုးလုံး၊ 32-bit နဲ့ 64-bit ပါပါတယ်။ |
-| [ARM · 23.8 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN.apk) | Android ဖုန်းနဲ့ Tablet အများစုမှာ သုံးတဲ့ ARMv7 သို့မဟုတ် ARM64 ဖြစ်မှ ရွေးပါ။ |
+| **[Universal · 49.3 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)** | **အကြံပြုဖိုင်** · ARM နဲ့ Intel နှစ်မျိုးလုံး၊ 32-bit နဲ့ 64-bit ပါပါတယ်။ |
+| [ARM · 23.9 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN.apk) | Android ဖုန်းနဲ့ Tablet အများစုမှာ သုံးတဲ့ ARMv7 သို့မဟုတ် ARM64 ဖြစ်မှ ရွေးပါ။ |
 | [Intel / AMD · 26.0 MB](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Intel.apk) | x86 သို့မဟုတ် x86_64 သုံးတဲ့ Android စက်အတွက်ပါ။ |
 
 **ဘာကြောင့် MB ကွာတာလဲ။** Universal မှာ စက်အမျိုးအစား လေးမျိုးအတွက် လိုအပ်တဲ့ VPN ဖိုင်တွေ ပါပါတယ်။ Android က ကိုယ့်စက်နဲ့ ကိုက်ညီတဲ့ဖိုင်ကို ရွေးသုံးပါတယ်။ ARM နဲ့ Intel ဖိုင်တွေမှာ သက်ဆိုင်ရာ စက်အတွက်ပဲ ထည့်ထားလို့ ဒေါင်းလုဒ်ဒေတာ သက်သာပါတယ်။ ဗားရှင်း၊ မျက်နှာပြင်၊ Free Key နဲ့ Premium လုပ်ဆောင်ချက်တွေ အတူတူပါပဲ။
@@ -84,10 +92,10 @@ Sign in with the same verified email on Android, on the website and in the Teleg
 <details>
 <summary>English · File sizes, compatibility and installation</summary>
 
-All three APKs are DailyFreeVPN v2.9.8 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
+All three APKs are DailyFreeVPN v2.9.11 with the same features and signing certificate. The Universal download includes all four CPU architectures. Android selects the compatible one. Choose a smaller download only if you know the Android device architecture.
 
-- **Universal · 49.2 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
-- **ARM · 23.8 MB** — ARMv7 and ARM64 Android phones and tablets.
+- **Universal · 49.3 MB** — ARMv7, ARM64, x86 and x86_64. This is the same APK as the website download.
+- **ARM · 23.9 MB** — ARMv7 and ARM64 Android phones and tablets.
 - **Intel / AMD · 26.0 MB** — x86 and x86_64 devices running Android.
 
 Open the downloaded APK and tap **Install** or **Update**. If the smaller APK is incompatible, try Universal without removing the existing app. Requires Android 8.0 or later, permission to install the APK, and permission to use a VPN. For Windows or Linux, use [Desktop](../README.md#desktop).
