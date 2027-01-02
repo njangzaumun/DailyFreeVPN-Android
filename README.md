@@ -2,11 +2,11 @@
   <img src="assets/dailyfreevpn.png" width="88" alt="DailyFreeVPN">
 </p>
 
-<h1 align="center">DailyFreeVPN for Android</h1>
+<h1 align="center">DailyFreeVPN</h1>
 
 <p align="center">
   နေ့စဉ် အခမဲ့ 1 GB ရယူပြီး ဖုန်းနဲ့ တက်ဘလက်မှာ တစ်ချက်နှိပ်ရုံနဲ့ VPN ချိတ်ပါ။<br>
-  Get 1 GB free each day. Tap Connect to choose a working route on Wi-Fi or mobile data.
+  Tap once to connect on Wi-Fi or mobile data. Get 1 GB free each day.
 </p>
 
 <p align="center">
