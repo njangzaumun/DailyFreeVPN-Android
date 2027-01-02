@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/dailyfreevpn.png" width="92" alt="DailyFreeVPN">
+</p>
+
 # DailyFreeVPN 3.0.6
 
 **[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/43/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
