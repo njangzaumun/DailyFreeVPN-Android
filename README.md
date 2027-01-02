@@ -1,14 +1,29 @@
 <p align="center">
-  <img src="assets/dailyfreevpn.png" width="92" alt="DailyFreeVPN">
+  <img src="assets/dailyfreevpn.png" width="88" alt="DailyFreeVPN">
 </p>
 
-# DailyFreeVPN 3.0.9
+<h1 align="center">DailyFreeVPN for Android</h1>
 
-**[Android အတွက် ဒေါင်းလုဒ်လုပ်ရန်](https://dailyfreevpn.com/downloads/android/51/DailyFreeVPN.apk)** · [စက်အလိုက် သုံးနည်း](DEVICES-MM.md) · [English](https://dailyfreevpn.com/help.html#en) · [中文](https://dailyfreevpn.com/help.html#zh)
+<p align="center">
+  နေ့စဉ် အခမဲ့ 1 GB ရယူပြီး ဖုန်းနဲ့ တက်ဘလက်မှာ တစ်ချက်နှိပ်ရုံနဲ့ VPN ချိတ်ပါ။<br>
+  Get 1 GB free each day. Tap Connect to choose a working route on Wi-Fi or mobile data.
+</p>
+
+<p align="center">
+  <a href="https://dailyfreevpn.com/downloads/android/51/DailyFreeVPN.apk"><strong>ဒေါင်းလုဒ်လုပ်ရန် · Download APK</strong></a> ·
+  <a href="DEVICES-MM.md">စက်အလိုက် သုံးနည်း</a> ·
+  <a href="https://dailyfreevpn.com/help.html#en">English</a> ·
+  <a href="https://dailyfreevpn.com/help.html#zh">中文</a> ·
+  <a href="#android-downloads">All downloads</a>
+</p>
+
+**DailyFreeVPN 3.0.9** · Android 8.0+ · Build 51 · Universal APK · [SHA-256](downloads/3.0.9/SHA256SUMS)
 
 ဖုန်းနဲ့ Android Tablet မှာ ကိုယ့်အကောင့်နဲ့ ဝင်ပြီး VPN ချိတ်နိုင်ပါပြီ။ အရင်သုံးခဲ့တဲ့ Key နဲ့ QR တွေကို ပြန်သုံးလို့မရတော့ပါ။ အရင်ဝယ်ထားတဲ့ Plan ရှိရင် မူလအကောင့်နဲ့ ပြန်ဝင်ပြီး ဝယ်ထားသော Plan မှာ စစ်ပါ။
 
-<img src="Home-3.0.9.png" width="280" alt="DailyFreeVPN 3.0.9 on Android">
+<p align="center">
+  <img src="Home-3.0.9.png" width="280" alt="DailyFreeVPN 3.0.9 on Android">
+</p>
 
 ## 3.0.9 မှာ ပြောင်းထားတာတွေ
 
