@@ -1,0 +1,18 @@
+{
+  "versionCode": 51,
+  "versionName": "3.0.9",
+  "files": {
+    "Universal": {
+      "size": 49865095,
+      "sha256": "016b91c383b54ddd1b6bb8d745d73f0c13c1ac4d25a58ecc0a040f4057a36163"
+    },
+    "ARM": {
+      "size": 24473713,
+      "sha256": "ab7ba9fa2ec17d9d722430ad5b817331ab07cf0e89bbcb15469aa3d70f1174e7"
+    },
+    "Intel": {
+      "size": 26636379,
+      "sha256": "03889a7dfac6cd5f7dbc47f210a4952bbcb59326bd85e4127a4a53b7955b5b10"
+    }
+  }
+}
