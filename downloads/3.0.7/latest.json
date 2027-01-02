@@ -1,0 +1,18 @@
+{
+  "versionCode": 47,
+  "versionName": "3.0.7",
+  "files": {
+    "Universal": {
+      "size": 49660295,
+      "sha256": "35f6288e5df4ee1caab0ed4921f4a659474ee614c0d94fa2b85b42028ec88fc8"
+    },
+    "ARM": {
+      "size": 24264817,
+      "sha256": "a60b2b1801d12a6261bee07923136df5f48d50d72e63dbba47085c58adacf3e5"
+    },
+    "Intel": {
+      "size": 26431579,
+      "sha256": "6fb99e92c3deadccea8bc6e79438841c44b563461240c736acc8a093a5dc9ae3"
+    }
+  }
+}
