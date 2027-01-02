@@ -72,7 +72,7 @@ Use the Universal APK if you are unsure of the CPU. Install over the existing ap
 | Android | Direct | GitHub mirror |
 |---|---|---|
 | Universal | [Download](https://dailyfreevpn.com/downloads/android/51/DailyFreeVPN.apk) | [Offline restore](downloads/3.0.9/) |
-| ARM | [Download](https://dailyfreevpn.com/downloads/android/51/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/main/downloads/3.0.9/DailyFreeVPN.apk) |
-| Intel | [Download](https://dailyfreevpn.com/downloads/android/51/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/main/downloads/3.0.9/DailyFreeVPN-Intel.apk) |
+| ARM | [Download](https://dailyfreevpn.com/downloads/android/51/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN/main/downloads/3.0.9/DailyFreeVPN.apk) |
+| Intel | [Download](https://dailyfreevpn.com/downloads/android/51/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN/main/downloads/3.0.9/DailyFreeVPN-Intel.apk) |
 
 [SHA-256](downloads/3.0.9/SHA256SUMS) · [Help](https://dailyfreevpn.com/help.html) · [Privacy](https://dailyfreevpn.com/shop-privacy.html)

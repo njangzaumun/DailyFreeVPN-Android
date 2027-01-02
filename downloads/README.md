@@ -6,9 +6,9 @@
 
 | Android | Direct | GitHub mirror |
 |---|---|---|
-| Universal | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN-Universal.apk) |
-| ARM | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN.apk) |
-| Intel | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN-Android/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN-Intel.apk) |
+| Universal | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN-Universal.apk) |
+| ARM | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN-ARM.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN.apk) |
+| Intel | [Download](https://dailyfreevpn.com/downloads/android/38/DailyFreeVPN-Intel.apk) | [GitHub](https://raw.githubusercontent.com/njangzaumun/DailyFreeVPN/7269b0c1dc46f90e3f8229af0156511d694b0e38/downloads/DailyFreeVPN-Intel.apk) |
 
 
 [SHA-256](SHA256SUMS)

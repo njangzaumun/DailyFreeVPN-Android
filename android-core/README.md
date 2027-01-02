@@ -2,9 +2,9 @@
 
 **Android 2.9.1** · [Download the app](../downloads/) · [Package checksums](../downloads/SHA256SUMS)
 
-မြန်မာ · ဒီဖိုင်တွဲမှာ VPN ချိတ်ဆက်ပုံ၊ ဖုန်းထဲမှာ VPN Key သိမ်းပုံနဲ့ Wi-Fi ကနေ မိုဘိုင်းဒေတာ ပြောင်းချိန်မှာ ချိတ်ဆက်မှုကို ပြန်စစ်ပုံ လေ့လာနိုင်ပါတယ်။ App တစ်ခုလုံး တည်ဆောက်ဖို့ လိုတဲ့ ဖိုင်အားလုံး မပါဝင်ပါဘူး။ ဖုန်းမှာသုံးဖို့ [Universal APK](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk) ကို ဒေါင်းပါ။
+မြန်မာ · ဒီဖိုင်တွဲမှာ VPN ချိတ်ဆက်ပုံ၊ ဖုန်းထဲမှာ VPN Key သိမ်းပုံနဲ့ Wi-Fi ကနေ မိုဘိုင်းဒေတာ ပြောင်းချိန်မှာ ချိတ်ဆက်မှုကို ပြန်စစ်ပုံ လေ့လာနိုင်ပါတယ်။ App တစ်ခုလုံး တည်ဆောက်ဖို့ လိုတဲ့ ဖိုင်အားလုံး မပါဝင်ပါဘူး။ ဖုန်းမှာသုံးဖို့ [Universal APK](https://github.com/njangzaumun/DailyFreeVPN/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk) ကို ဒေါင်းပါ။
 
-中文 · 本目录公开 Android 端的部分连接代码和测试，包括配置解析、本地密钥存储和网络切换。这些文件无法单独构建完整的应用。如需安装，请下载[通用版 APK](https://github.com/njangzaumun/DailyFreeVPN-Android/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)。
+中文 · 本目录公开 Android 端的部分连接代码和测试，包括配置解析、本地密钥存储和网络切换。这些文件无法单独构建完整的应用。如需安装，请下载[通用版 APK](https://github.com/njangzaumun/DailyFreeVPN/raw/refs/heads/main/downloads/DailyFreeVPN-Universal.apk)。
 
 ## What you can inspect
 
